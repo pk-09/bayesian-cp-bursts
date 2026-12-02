@@ -8,7 +8,7 @@ T1=dict(rate=[58.5,35.9,59.0,30.8,50.8,35.4,47.2,35.4,38.5,35.4,30.3,53.8,58.5,2
 ir=[r['rate'][0]<=T1['rate'][i]<=r['rate'][2] for i,r in enumerate(rows)]
 idd=[r['dur'][0]<=T1['dur'][i]<=r['dur'][2] for i,r in enumerate(rows)]
 pfm=[T1['pf'][i] in r['pf'][0] for i,r in enumerate(rows)]
-print('TableI rate in CI',sum(ir),[i+1 for i,x in enumerate(ir) if not x]); print('dur in CI',sum(idd),[i+1 for i,x in enumerate(idd) if not x]); print('pf match',sum(pfm))
+print('Table II rate in CI',sum(ir),[i+1 for i,x in enumerate(ir) if not x]); print('dur in CI',sum(idd),[i+1 for i,x in enumerate(idd) if not x]); print('pf match',sum(pfm))
 # distance of table I to CI for those outside
 for i,r in enumerate(rows):
     if not ir[i] or not idd[i]: print(i+1,'rate',T1['rate'][i],r['rate'].round(1),'dur',T1['dur'][i],r['dur'].round(0),'short',np.round(r['short'],1))

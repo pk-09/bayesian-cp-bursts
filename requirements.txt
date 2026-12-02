@@ -1,4 +1,4 @@
-# versions used for the paper's Python analyses
+# versions used for the paper's Python analyses (Python 3.13)
 numpy>=2.0        # 2.5.3 used
 scipy>=1.13       # 1.18.1 used
 matplotlib>=3.8   # 3.11.2 used

@@ -3,4 +3,3 @@ no-lag smoothed   0.0 ms: corr with full median 0.9939; bursts at 4.1x median 11
 no-lag smoothed  30.0 ms: corr with full median 0.9959; bursts at 4.1x median 104.7 (full 79.0)
 no-lag smoothed  54.7 ms: corr with full median 0.9984; bursts at 4.1x median 86.3 (full 79.0)
 no-lag smoothed  80.0 ms: corr with full median 0.9955; bursts at 4.1x median 65.9 (full 79.0)
-exit 0

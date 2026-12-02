@@ -4,7 +4,7 @@ Bursts: contiguous visits of the burst state in the argmax state time course.
 Burst state, rule: highest group-mean 13-30 Hz power in the state PSDs (osl-dynamics convention);
 matched (simulations): state whose probability correlates best with the true burst power."""
 import sys, os, json, pickle, numpy as np, pandas as pd
-RES = os.path.abspath(sys.argv[1]); os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'python'))
+RES = os.path.abspath(sys.argv[1]); os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'python')); sys.path.insert(0, os.getcwd())
 exec(open('bench_an_v.py').read().split("variants = [")[0])
 BENCH = R
 OFF = 10

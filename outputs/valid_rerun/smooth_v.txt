@@ -1,0 +1,5 @@
+roughness (mean sq. 1st diff / var): full 0.0340  nolag 0.0489
+no-lag smoothed   0.0 ms: corr with full median 0.9938; bursts at 4.1x median 115.2 (full 79.0)
+no-lag smoothed  30.0 ms: corr with full median 0.9955; bursts at 4.1x median 106.0 (full 79.0)
+no-lag smoothed  54.7 ms: corr with full median 0.9979; bursts at 4.1x median 86.9 (full 79.0)
+no-lag smoothed  80.0 ms: corr with full median 0.9955; bursts at 4.1x median 66.0 (full 79.0)

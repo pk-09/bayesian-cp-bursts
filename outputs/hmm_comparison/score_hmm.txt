@@ -67,24 +67,3 @@
 "rule_state": 2
 }
 }
-mixed signed onset med -53 ms, offset med 61 ms; xcorr lag samples -2.0
-close signed onset med -44 ms, offset med 57 ms; xcorr lag samples 0.5
-overlap signed onset med -56 ms, offset med 74 ms; xcorr lag samples 1.0
-best run 1 FE [22.4674, 22.4706, 22.4691] burst state 0
-state peak (>=3 Hz): [9.5, 3.0, 3.0]  beta-band power: [0.0426 0.0254 0.0095]
-burst-state beta peak per control (13-30 Hz): median 15.5
-run agreement of burst-state probability (median over controls) per pair: [0.247 0.831 0.436]
-HMM burst rate /min 53.8 +- 15.4 (median 56.9) | full method 40.4 +- 13.4
-HMM mean lifetime ms 312.5 +- 67.4 (median 306.6)
-HMM fractional occupancy of burst state 29.2 +- 12.0 (median 26.7) %
-full-method onsets found by HMM (+-50 ms): median 0.22; HMM onsets found by full: median 0.17; F1 median 0.17 (range 0.09-0.37)
-corr(HMM burst-state probability, full-method beta activation): median 0.28 (range 0.17-0.42)
-across-control corr of rates HMM vs full: 0.17
-HMM strata amp [0.5  0.67 0.73] dur [0.58 0.6  0.7 ] freq [0.19 0.74 0.92]
-mixed burst state peak 9.5
-mixed best run 3 state peaks [9.5, 9.5, 10.0] burst state 0
-close best run 1 state peaks [9.5, 9.5, 9.0] burst state 2
-overlap best run 3 state peaks [10.0, 11.0, 9.5] burst state 1
-null_ap best run 2 state peaks [3.0, 3.0, 3.0] burst state 1
-null_nb best run 3 state peaks [20.0, 3.0, 20.0] burst state 2
-null_tr best run 3 state peaks [3.0, 3.0, 3.0] burst state 2

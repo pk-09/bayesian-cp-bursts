@@ -1,0 +1,16 @@
+Table II rate in CI 21 [3, 21]
+dur in CI 23 []
+pf match 23
+3 rate 59.0 [59.5 62.1 64.6] dur 126.2 [122. 128. 132.] short [ 59.5 127.6]
+21 rate 53.8 [53.8 55.9 57.9] dur 111.3 [110. 112. 113.] short [ 54.4 111.7]
+11 [np.float64(-16896127.0), np.float64(-16896129.0), np.float64(-16953533.0)] [np.int64(27), np.int64(27), np.int64(24)]
+14 [np.float64(-23407369.0), np.float64(-23407370.0), np.float64(-23445410.0)] [np.int64(27), np.int64(27), np.int64(24)]
+bootstrap 95% width rate median 19.5 range 7.7 25.1
+bootstrap 95% width dur median 24.8 range 9.2 150.8
+posterior width rate median/range 3.1 1.5 5.1  dur 5.9 3.6 17.5
+ratio rate 5.8 dur 4.3
+per-draw median minus plug-in: median 1.03 range 0.0 3.59
+dur per-draw minus plug-in median -0.3 -2.4 2.9
+amp width median 0.13 between SD 0.47
+relsd median 0.078 range 0.059 0.112
+ess rate min 420.32227464105864 dur min 676.739089984337

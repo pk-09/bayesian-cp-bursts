@@ -3,7 +3,7 @@ Scalars: median and max R-hat, median and min bulk ESS, median and max MCSE over
 Vectors (normalized beta spectrum and activation): median and 99th percentile of R-hat, median and
 1st percentile of bulk ESS, median and 99th percentile of relative MCSE, over entries and controls."""
 import sys, pickle, numpy as np
-fn = sys.argv[1]; res = pickle.load(open(fn, 'rb')); EX = (11, 14)
+fn = sys.argv[1] if len(sys.argv) > 1 else 'diag_res_v.pkl'; res = pickle.load(open(fn, 'rb')); EX = (11, 14)
 keep = [c for c in range(1, 24) if c not in EX]; out = {}
 for w in ('13', '200'):
     for k in ('rate', 'dur', 'centroid', 'tau'):

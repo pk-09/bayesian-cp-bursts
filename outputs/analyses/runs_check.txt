@@ -1,0 +1,5 @@
+no-lag: controls whose 3 beta factors agree (r>=0.999): 0 /23; runs reaching limit: 15 /69
+full: burn-in 112-160 median 120; final 124-172; retained draws [13]
+full: controls whose 3 beta activations agree (r>=0.999): 20 /23
+scale of selected beta factor across runs (max/min-1): median 14%, max 53%
+min pairwise congruence, other 21 controls: min 0.9973 median 0.9998; control 2 0.387, control 14 0.626

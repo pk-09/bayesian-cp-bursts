@@ -12,4 +12,3 @@
  onset agreement +-50ms: full bursts found by nmf 0.992, nmf bursts found by full 0.858
 nolag with the full-method multiplier: bursts 114.4 onset agreement [0.996 0.687]
 nmf with the full-method multiplier: bursts 101.4 onset agreement [0.999 0.778]
-exit 0

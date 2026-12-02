@@ -1,0 +1,2 @@
+c1:14.4 c2:20.8 c3:17.2 c4:8.4 c5:32.9 c6:13.4 c7:12.8 c8:15.2 c9:19.0 c10:14.3 c11:11.2 c12:14.9 c13:15.6 c14:7.7 c15:15.4 c16:10.0 c17:11.5 c18:13.6 c19:7.9 c20:18.0 c21:30.6 c22:10.5 c23:16.0
+max/median of the beta activation: median over controls 14.4; smallest: control 14 (7.7); second smallest: control 19 (7.9)

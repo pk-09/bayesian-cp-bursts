@@ -1,17 +1,24 @@
 # participant data and derived results: never commit
-results_tde15/
+results_tde15
 *.mat
 *.bdf
 *.npz
 *.npy
 *.pkl
 subject_map.json
-**/out/
+out
 diag_parts*/
 sens_parts/
+hmm_comparison/data/
+hmm_comparison/results*
+# files written by the scripts
+python/*.csv
+python/*.json
+python/*.tex
+python/*_check.png
+python/rerun_log.tsv
+credible_intervals/*.tex
 # python / OS
 __pycache__/
 *.pyc
 .DS_Store
-python/*_check.png
-python/*.csv

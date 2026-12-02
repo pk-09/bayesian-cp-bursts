@@ -1,0 +1,2 @@
+4.1x: real 81.4+-27.1, surrogates 83.0+-22.5/min; real>surr in 13/23; Wilcoxon p=0.917
+5.9x: real 47.6+-20.4, surrogates 35.0+-12.2/min; real>surr in 20/23; Wilcoxon p=8.85e-05

@@ -2,4 +2,3 @@ mode lag: prior term / data term (median over entries), per component: [5.e-06 6
 mode freq: prior term / data term (median over entries), per component: [5.2e-05 2.8e-05 3.1e-05]
 mode time: prior term / data term (median over entries), per component: [0.006835 0.004673 0.005073]
 alpha_lambda post shape 11952.000001  alpha_tau post shape 3213270.000001
-exit 0

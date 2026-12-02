@@ -1,4 +1,3 @@
 beta components per control: [ 0  3 12  8] -> controls with >=2: 20
 selected only: 40.4+-13.4/min; all beta comps (union, overlapping merged): 81.4+-27.1/min
 in the 20 controls with >=2 beta comps: 43.6 -> 90.7/min
-exit 0

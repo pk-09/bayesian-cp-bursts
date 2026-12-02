@@ -1,8 +1,0 @@
-median |jump at 2 s boundary| / median |step| per control: [1.11 1.26 1.01 1.06 0.87 1.21 1.14 1.1  1.18 1.05 1.14 1.17 1.09 1.22
- 1.11 1.07 1.34 1.04 1.2  1.43 1.07 1.14 1.12]
-fraction of burst peaks within 0.25 s of a boundary (chance 0.25): mean 0.000, per control range 0.13-0.34, n=1810
-pooled 0.24972375690607734 pooled within 0.1 s (chance 0.10): 0.10165745856353592
-histogram of peak phase (0.1 s bins): [ 96  88 101  89  92 101 104 102  95  86  84  84  86  81  95  92  81  78
-  87  88]
-chi2 uniform p = 0.8793937711115909
-exit 0

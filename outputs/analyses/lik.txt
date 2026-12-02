@@ -5,4 +5,3 @@ share of sum of squares at 5-12 Hz: 20%, 13-30 Hz: 74%
 residual corr between lag slices: adjacent 0.990, outermost 0.090
 integrated autocorrelation: time 15.0 samples (150 ms), frequency 3.2 bins
 entries 6426540 -> effective independent ~ 8853 (overcount factor ~726, posterior SD too narrow by ~27x)
-exit 0

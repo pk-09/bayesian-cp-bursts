@@ -8,4 +8,3 @@ split: first half selects 3.5 (r 0.755); second half own optimum 4.0 (r 0.784); 
 second-half rate with transferred vs own multiplier: 56.2 vs 43.2/min
 Hilbert envelope: selected 2.0 x median (mean r 0.828)
 envelope rate 99.2/min vs factor 40.4/min; factor events matched by envelope events 0.76, envelope events matched by factor events 0.31, F1 0.43 (onsets within 50 ms)
-exit 0

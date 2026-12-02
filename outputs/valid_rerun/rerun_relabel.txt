@@ -5,4 +5,3 @@ relabel c20 attempt 1 seed 120001 b 120 e 132 ok True
 relabel 14 {'b': 130, 'e': 142, 'draws': 13, 'nonid': 0, 'attempts': 2, 'seed': 114001, 'ok': True}
 relabel 20 {'b': 120, 'e': 132, 'draws': 13, 'nonid': 0, 'attempts': 2, 'seed': 120001, 'ok': True}
 stage done relabel
-exit 0

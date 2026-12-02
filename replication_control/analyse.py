@@ -3,7 +3,7 @@ sys.path.insert(0, '../python'); import burst_detection_final as bd
 from scipy.io import loadmat
 FOI = np.arange(5, 41)
 R = {cd: pickle.load(open(f'repl_{cd}.pkl', 'rb')) for cd in ('L', 'U', 'N')}
-A = pickle.load(open('../cmp/realcmp_v.pkl', 'rb')); full_mat = A['full']['fac']
+A = pickle.load(open('../python/realcmp_v.pkl', 'rb')); full_mat = A['full']['fac']
 res = {}
 for cd in ('L', 'U', 'N'):
     first_bad = 0; reruns = 0; never = 0; b1 = []; agree = 0; z_all = []; rate = []; pkf = []

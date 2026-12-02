@@ -2,12 +2,12 @@
 Burst state chosen by (abs) highest mean 13-30 Hz power, or (rel) highest 13-30 Hz power relative to the state's total 3-40 Hz power."""
 import sys, os, numpy as np, pickle
 H = os.path.dirname(os.path.abspath(__file__))
-sys.argv = ['x', H + '/out/results']; exec(open(H + '/score_hmm.py').read().split("out = []; summary")[0])
+sys.argv = ['x', H + '/results']; exec(open(H + '/score_hmm.py').read().split("out = []; summary")[0])
 A = pickle.load(open('realcmp_v.pkl', 'rb')); OFFS = 0.975 + 14 / 256; T0, T1 = OFFS, OFFS + (NA - 1) / 100
 full_rate = np.array([len(r['on']) / (NA / 100 / 60) for r in A['full']['rows']])
 def load(K, r):
     global RES
-    RES = H + ('/out/results' if K == 3 else f'/out/results_K{K}'); return run('real', r)
+    RES = H + ('/results' if K == 3 else f'/results_K{K}'); return run('real', r)
 def pick(R, how):
     f = R['f']; m = R['psd'].mean(0); b = (f >= 13) & (f <= 30); tot = (f >= 3) & (f <= 40)
     v = m[:, b].mean(1) if how == 'abs' else m[:, b].mean(1) / m[:, tot].mean(1)

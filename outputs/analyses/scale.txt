@@ -6,4 +6,3 @@ within run (control 1, 13 draws): CV of factor scale per mode (lag,freq,time) x 
  [0.0005 0.001  0.0008]
  [0.0008 0.0006 0.0011]]
 posterior mean of raw time factor vs of scale-invariant time course: corr per comp [1. 1. 1.]
-exit 0

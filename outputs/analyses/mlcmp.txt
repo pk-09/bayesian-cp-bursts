@@ -1,0 +1,2 @@
+corr median 0.9999 min 0.9997 (control 14); same peak 23/23
+bursts Bayesian 78.7 ML 77.7 max|diff| 3; mean ctrl median dur Bayesian 128.5 ML 128.7

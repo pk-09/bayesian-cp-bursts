@@ -24,4 +24,3 @@ sens c19 sqrt attempt 2 seed 219001 b 100 e 500 ok False
 sens c19 sqrt attempt 3 seed 319001 b 100 e 500 ok False
 sens c19 sqrt attempt 4 seed 419001 b 120 e 132 ok True
 stage done sens
-exit 0

@@ -1,0 +1,9 @@
+null_ap full at 4.1x median: 46.1 events/min (5 data sets)
+null_ap nolag no valid chain in any of the 5 data sets
+null_ap nmf at 4.1x median: 67.2 events/min (5 data sets)
+null_nb full at 4.1x median: 56.8 events/min (5 data sets)
+null_nb nolag no valid chain in any of the 5 data sets
+null_nb nmf at 4.1x median: 70.3 events/min (5 data sets)
+null_tr full at 4.1x median: 41.2 events/min (5 data sets)
+null_tr nolag no valid chain in any of the 5 data sets
+null_tr nmf at 4.1x median: 63.3 events/min (5 data sets)

@@ -1,12 +1,13 @@
 """Likelihood sensitivity: base (15 lags, 10 ms grid, power), 7 lags, 20 ms grid, sqrt-power scale.
 Keeps posterior mean and posterior SD (over relabeled retained samples) of all factors."""
-import sys, glob, numpy as np, pickle
+import os, sys, glob, numpy as np, pickle
 from multiprocessing import Pool
 sys.path.insert(0,'.'); from lib import *
 from scipy.io import loadmat
 from surr import source
 FILES=sorted(glob.glob('../results_tde15/control_*_tde15_results.mat'))
 TOI20=np.round(np.arange(1,120.0001,0.02),2)
+os.makedirs('sens_parts', exist_ok=True)
 def post(Y,seed):
     hist,b,e=gibbs_nncp(Y,3,500,seed)
     samp=hist[b-1:e]; F=align_average(hist,b,e)

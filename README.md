@@ -14,12 +14,12 @@ component, and detects bursts in its scale-invariant activation with a group-cal
 | Folder | Contents |
 |---|---|
 | `matlab/` | Main pipeline used for the paper's results: time-delay embedding (15 lags), multitaper tensor (FieldTrip), Bayesian nonnegative CP Gibbs sampler (rank 3, 3 runs per control), relabeling, valid-run reruns. See `matlab/README_pipeline.txt`. |
-| `python/` | Burst detection and Tables I–II (`burst_detection_final.py`), all paper figures, and the additional analyses (Python reimplementation of the sampler in `lib.py`). **Run every script from inside this folder**; scripts share intermediate files (`*.pkl`) written here. |
+| `python/` | Burst detection and Tables II–III (`burst_detection_final.py`), all paper figures, and the additional analyses (Python reimplementation of the sampler in `lib.py`). **Run every script from inside this folder**; scripts share intermediate files (`*.pkl`) written here. |
 | `hmm_comparison/` | Comparison with the osl-dynamics TDE-HMM. |
 | `replication_control/` | Control for the lag mode: time-shifted copies vs unshifted replicated copies. |
 | `credible_intervals/` | Long Gibbs chains and posterior credible intervals of the burst metrics (Appendix B.4). |
 | `junctions/` | Bursts relative to concatenation junctions between epochs. Needs the source files and a private subject map (not included). |
-| `outputs/` | Text outputs of the analyses as reported in the paper (`valid_rerun/` = final versions under the valid-run rule; `analyses/` = earlier runs, kept for reference) and the rerun log. |
+| `outputs/` | Text outputs of the scripts, as reported in the paper: `valid_rerun/` (analyses of the Python chains under the valid-run rule; the versions in the paper), `analyses/` (analyses of the MATLAB results, and first versions of the chain analyses kept for reference), one folder per separate study, and the rerun log. `outputs/README.md` lists which script wrote each file and where it is used. |
 | `fig/` | The nine figures of the paper. |
 
 ## Data
@@ -39,7 +39,7 @@ The scripts expect the MATLAB pipeline output (`control_XX_tde15_results.mat`, o
 * MATLAB R2018b or newer, [FieldTrip](https://www.fieldtriptoolbox.org/), [Tensor Toolbox](https://www.tensortoolbox.org/) v3.6 or newer.
   `rtnorm.m` (truncated Gaussian sampler by V. Mazet, GPL-2) must be downloaded separately, see
   [THIRD_PARTY.md](THIRD_PARTY.md). The Statistics Toolbox is optional (`matlab/stats_fallback/`).
-* Python 3.10+ with the packages in `requirements.txt`. The HMM comparison additionally needs
+* Python 3.10 or newer (3.13 was used) with the packages in `requirements.txt`. The HMM comparison additionally needs
   [osl-dynamics](https://github.com/OHBA-analysis/osl-dynamics) (2.3.0 was used, with TensorFlow 2.19).
 
 ## Reproducing the paper
@@ -49,10 +49,10 @@ Set the paths at the top of `matlab/run_tde15_pipeline.m` and run it. It writes
 `control_XX_tde15_results.mat` for controls 1–23. Runs that do not reach burn-in and the stopping
 rule within 500 iterations are rerun with `matlab/rerun_failed.m` (new seeds 2000·c + 10·r + k).
 
-### 2. Burst metrics, Tables I–II and threshold
+### 2. Burst metrics (Tables II and III) and threshold
 ```
 cd python
-python burst_detection_final.py        # table1_per_control.csv, table2_group_summary.csv
+python burst_detection_final.py        # burst_metrics_per_control.csv (Table II), burst_metrics_group_summary.csv (Table III)
 ```
 
 ### 3. Figures (all written to `fig/`)
@@ -72,31 +72,45 @@ versions reported in the paper.
 | Analysis in the paper | Chains | Analysis |
 |---|---|---|
 | Python reimplementation vs MATLAB (also writes `Y_c01.npy` for `lik.py`, `prior.py`, `scale.py`) | `val.py` | – |
-| Maximum-likelihood CP comparison | `mlcp.py` | `mlcmp.py` |
+| Maximum-likelihood CP comparison | `mlcp.py` (fits; the summary it prints is superseded) | `mlcmp.py` |
 | Simulation benchmark and null conditions (Appendix A) | `bench_gen.py`, `rerun_invalid.py bench` | `bench_an_v.py`, `bench_all_v.py` (all-component option), `durcorr_v.py`, `nullrate_v.py` |
 | Phase-randomised surrogates | `surr.py`, `surr5.py`, `rerun_invalid.py surr` | `surr_an5_v.py`, `allbeta_surr_v.py`, `single59_surr_v.py` |
 | No-lag Bayesian model and TF-NMF on the real data | `real.py 0`, `real.py 1`, `real2.py`, `rerun_invalid.py nolag_real` | `realcmp_v.py`, `smooth_v.py` (lag mode vs moving average) |
 | Likelihood sensitivity (lags, grid, sqrt power) | `sens.py`, `rerun_invalid.py sens` | `sens_an_v.py`, `sqrt_best_v.py` |
-| Relabeling | `relabel.py`, `rerun_invalid.py relabel` | `relabel_counts.py` |
-| Cross-chain diagnostics (Appendix B.1, Table B1) | `diag.py`, `rerun_invalid.py diag`, `merge_diag.py` | `diag_an_v.py`, `diag_table.py`, `draws13v200.py`, `tau_lambda_check.py` |
-| Burn-in, priors, likelihood, scaling, local modes | – | `burnin_test.py`, `prior.py`, `lik.py`, `scale.py`, `mode_fit.py`, `mlcp.py` |
-| All-beta alternative selection rule | – | `allbeta.py`, `allbeta_real.py`, `allbeta_table.py` |
-| Peak checks, run consistency, Vinding-style metrics, junctions within data, bootstrap | – | `peakchk.py`, `runs_check.py`, `vind.py`, `junc.py`, `boot.py` |
+| Relabeling: label switching within runs (Appendix A.6) | `relabel_counts.py` (all controls; runs the chains and prints the counts), `rerun_invalid.py relabel` (controls 14 and 20) | `relabel.py` (also agreement across the MATLAB runs) |
+| Cross-chain diagnostics (Appendix B.1, Table B1) | `diag.py`, `rerun_invalid.py diag`, `merge_diag.py` | `diag_an_v.py`, then `diag_table.py` (Table B1), `draws13v200.py`, `tau_lambda_check.py` |
+| Burn-in, priors, likelihood, scaling, local modes | `burnin_test.py` runs its own chains; `prior.py`, `lik.py`, `scale.py` need `val.py` first | `burnin_test.py`, `prior.py`, `lik.py`, `scale.py`, `mode_fit.py` |
+| All-beta alternative selection rule | – | `allbeta.py`, `allbeta_real.py`, `allbeta_table.py` (Table III, lower block), `dynamic_range.py` (control 19) |
+| Spectral peak checks, band-pass envelope detector, bootstrap of the threshold | – | `peakchk.py`, `vind.py`, `boot.py` |
+| Run consistency of the full and no-lag models (Table IV) | `real2.py` | `runs_check.py` |
 
 Superseded first versions, kept because other scripts load parts of them: `bench_an.py`,
 `bench_all.py`, `allbeta_surr.py`, `diag_an.py`, `nullrate.py`, `realcmp.py`, `sens_an.py`,
 `smooth.py`, `surr_an5.py`, `bench_tex.py`.
 
 ### 5. Separate studies
-* **TDE-HMM comparison** (`hmm_comparison/`): `make_inputs.py` → `run_hmm.py` (in the osl-dynamics
-  environment) → `score_hmm.py`, `real_hmm_v2.py`, `real_hmm_K_v2.py`, `real_hmm_K2_v2.py`, `strata_hmm.py`.
-* **Lag-mode replication control** (`replication_control/`): `replicate_control.py`, then `analyse.py`.
-* **Credible intervals** (`credible_intervals/`): `python long_chains.py 2000 2` (about 2 h on 2 cores),
-  then `analyse.py` and `check2.py` (Appendix B.4, Table B2).
+* **TDE-HMM comparison** (`hmm_comparison/`; Appendix A.7 and the TDE-HMM rows of Tables A1–A3):
+  ```
+  cd python
+  python ../hmm_comparison/make_inputs.py ../hmm_comparison/data   # after bench_gen.py and rerun_invalid.py bench
+  cd ../hmm_comparison
+  python run_hmm.py                        # in the osl-dynamics environment; writes results/
+  python run_hmm.py real --states 4 6 8    # writes results_K4/, results_K6/, results_K8/
+  python score_hmm.py results              # simulation benchmark
+  python strata_hmm.py; python align_check.py
+  python real_hmm_v2.py; python real_hmm_K_v2.py; python real_hmm_K2_v2.py   # real data; after python/realcmp_v.py
+  ```
+* **Lag-mode replication control** (`replication_control/`): `replicate_control.py`, then `analyse.py`
+  (after `python/realcmp_v.py`).
+* **Credible intervals** (`credible_intervals/`; Appendix B.4): `python long_chains.py 2000 2` (about 2 h on
+  2 cores), then `analyse.py`, `check2.py` and `table_b2.py` (Table B2).
 * **Concatenation junctions** (`junctions/`): set `LCMV_DIR`, `TDE7_DIR` and `SUBJECT_MAP` and run
-  `junctions.py` from that folder after `python/realcmp_v.py`.
+  `junctions.py`, then `summarise.py`, from that folder after `python/realcmp_v.py`.
 
-Seeds are fixed throughout (control c, run r: 1000·c + r; MATLAB reruns 2000·c + 10·r + k; Python reruns add 100000·k), so the chains are reproducible.
+Seeds are fixed throughout (control c, run r: 1000·c + r; MATLAB reruns 2000·c + 10·r + k; Python reruns add 100000·k).
+The Python analyses were re-run from a clean clone with the package versions in `requirements.txt`: the tables, the figures and
+the text outputs in `outputs/` were reproduced exactly, and the chains tested were bit-identical to the original runs. Other
+NumPy/SciPy or BLAS versions may give small numerical differences in the chains.
 
 ## Licence
 

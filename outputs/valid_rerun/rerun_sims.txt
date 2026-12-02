@@ -189,4 +189,3 @@ simB 10 nolag attempt 8 seed 800001 b 100 e 500 ok False
 simB 10 nolag attempt 9 seed 900001 b 120 e 500 ok False
 simB 10 nolag attempt 10 seed 1000001 b 100 e 500 ok False
 stage done sims
-exit 0

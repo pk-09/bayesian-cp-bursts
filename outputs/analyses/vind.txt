@@ -1,2 +1,1 @@
 rate 99.2 +- 12.5 /min; control-median dur mean 120.3; pooled median 118.9 ms, 95% 63.5-398.2
-exit 0

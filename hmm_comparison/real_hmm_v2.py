@@ -1,6 +1,6 @@
 """Real data: osl-dynamics TDE-HMM (group model of the 23 controls, best of 3 runs) vs the full method."""
 import sys, os, numpy as np, pickle
-H=os.path.dirname(os.path.abspath(__file__)); sys.argv = ['x', H+'/out/results']; exec(open(H+'/score_hmm.py').read().split("out = []; summary")[0])
+H=os.path.dirname(os.path.abspath(__file__)); sys.argv = ['x', H+'/results']; exec(open(H+'/score_hmm.py').read().split("out = []; summary")[0])
 A = pickle.load(open('realcmp_v.pkl', 'rb'))
 OFFS = 0.975 + 14 / 256; T0, T1 = OFFS, OFFS + (NA - 1) / 100
 b, RR = best('real'); R = RR[b]; k = bstate(R)

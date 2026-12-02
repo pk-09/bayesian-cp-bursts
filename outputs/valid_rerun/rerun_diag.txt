@@ -5,4 +5,3 @@ diag c14 r1 attempt 1 seed 114001 b 130 e 330 ok True
 diag c20 r1 attempt 0 seed 20001 b 100 e 600 ok False
 diag c20 r1 attempt 1 seed 120001 b 120 e 320 ok True
 stage done diag
-exit 0

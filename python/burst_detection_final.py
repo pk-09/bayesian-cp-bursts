@@ -1,6 +1,6 @@
 """
 Final burst-detection pipeline for "Bayesian CP Tensor Decomposition Framework
-for Resting-State M/EEG Burst Analysis" (Tables I and II, text numbers).
+for Resting-State M/EEG Burst Analysis" (Tables II and III of the paper, text numbers).
 
 Steps
 1. For each control and each of the 3 Gibbs runs, take the post-relabeling mean
@@ -22,9 +22,10 @@ Steps
    of the raw source signal near each supra-threshold peak).
 5. Group summaries (mean, SD, median, Q1, Q3, min, max).
 
-Inputs (edit the paths below)
+Inputs
 INPUT_FORMAT = "tde15": RESULTS_DIR with the control_XX_tde15_results.mat files
-               written by run_tde15_pipeline.m (15 embeddings). Each file holds
+               written by run_tde15_pipeline.m (15 embeddings); default ../results_tde15,
+               or the RESULTS_DIR environment variable. Each file holds
                freq_f, time_f (per run), foi and embedded_data (row 1 = source signal).
 INPUT_FORMAT = "legacy": the original 7-embedding results
 - RESULTS_MAT: none/per_control_burst_metrics.mat   (MATLAB v7.3, read with h5py)
@@ -374,8 +375,8 @@ def main():
                         min=v.min(), max=v.max())
     table2 = pd.DataFrame(stats).T
 
-    table1.to_csv(os.path.join(OUT_DIR, "table1_per_control.csv"), index=False)
-    table2.to_csv(os.path.join(OUT_DIR, "table2_group_summary.csv"))
+    table1.to_csv(os.path.join(OUT_DIR, "burst_metrics_per_control.csv"), index=False)       # Table II
+    table2.to_csv(os.path.join(OUT_DIR, "burst_metrics_group_summary.csv"))                 # Table III
     pd.set_option("display.width", 200)
     print(table1.round(3).to_string(index=False))
     print(table2.round(2).to_string())

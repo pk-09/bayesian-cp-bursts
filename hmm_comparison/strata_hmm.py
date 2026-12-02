@@ -1,5 +1,5 @@
 import sys, os, numpy as np
-H = os.path.dirname(os.path.abspath(__file__)); sys.argv = ['x', H + '/out/results']; exec(open(H + '/score_hmm.py').read().split("out = []; summary")[0])
+H = os.path.dirname(os.path.abspath(__file__)); sys.argv = ['x', H + '/results']; exec(open(H + '/score_hmm.py').read().split("out = []; summary")[0])
 b, RR = best('mixed'); R = RR[b]; k = bstate(R); tr = []; hit = []
 for i, nm in enumerate(R['files']):
     e = BENCH[('mixed', int(nm.split('_')[-1].split('.')[0]))]; r = score(events(R['alp'][i], k, TF[0], TF[NA - 1]), e['truth'])

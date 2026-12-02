@@ -22,4 +22,3 @@ control 21: burn-in 120, stop 132, retained draws 13, non-identity 0
 control 22: burn-in 150, stop 162, retained draws 13, non-identity 0
 control 23: burn-in 112, stop 124, retained draws 13, non-identity 0
 within-run label switching: 0 of 1075 retained draws needed a non-identity permutation; draws per run median 13
-exit 0

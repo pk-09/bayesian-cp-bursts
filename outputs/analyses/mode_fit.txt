@@ -6,4 +6,3 @@ control 14: averaged runs [1, 3]
   run 1 (averaged): peaks [19, 22, 27]; RMSE 8.8000; explained variance 79.912%; log-lik -23094990.8; log-lik + log-prior -23139241.5
   run 2 (other solution): peaks [12, 21, 25]; RMSE 8.8538; explained variance 79.666%; log-lik -23134191.6; log-lik + log-prior -23177840.4
   run 3 (averaged): peaks [19, 22, 27]; RMSE 8.7999; explained variance 79.913%; log-lik -23094954.0; log-lik + log-prior -23140212.0
-exit 0

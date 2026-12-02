@@ -1,5 +1,5 @@
 import sys,os,numpy as np
-sys.argv=['x','out/results']; src=open('score_hmm.py').read().split("out = []; summary")[0]; exec(src)
+sys.argv=['x','results']; src=open('score_hmm.py').read().split("out = []; summary")[0]; exec(src)
 for cond in ('mixed','close','overlap'):
     b,RR=best(cond); R=RR[b]; k=bstate(R); on=[];off=[]; lag=[]
     for i,nm in enumerate(R['files']):

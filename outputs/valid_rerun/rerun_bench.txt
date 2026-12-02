@@ -296,4 +296,3 @@ bench null_tr 4 nolag attempt 8 seed 800005 b 154 e 500 ok False
 bench null_tr 4 nolag attempt 9 seed 900005 b 100 e 500 ok False
 bench null_tr 4 nolag attempt 10 seed 1000005 b 112 e 500 ok False
 stage done bench
-exit 0

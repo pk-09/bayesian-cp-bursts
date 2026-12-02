@@ -1,0 +1,1 @@
+single 5.9x: real 15.4, surr 12.9; real>surr 17/23; p=0.037

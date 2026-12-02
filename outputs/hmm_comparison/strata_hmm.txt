@@ -1,0 +1,8 @@
+HMM strata amp [0.5  0.67 0.73] dur [0.58 0.6  0.7 ] freq [0.19 0.74 0.92]
+mixed burst state peak 9.5
+mixed best run 3 state peaks [9.5, 9.5, 10.0] burst state 0
+close best run 1 state peaks [9.5, 9.5, 9.0] burst state 2
+overlap best run 3 state peaks [10.0, 11.0, 9.5] burst state 1
+null_ap best run 2 state peaks [3.0, 3.0, 3.0] burst state 1
+null_nb best run 3 state peaks [20.0, 3.0, 20.0] burst state 2
+null_tr best run 3 state peaks [3.0, 3.0, 3.0] burst state 2
