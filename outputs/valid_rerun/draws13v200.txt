@@ -1,0 +1,5 @@
+chains 63
+|rate13-rate200| /min median 0.1744 max 1.8682 min 0.0071
+|dur13-dur200| ms median 0.3195 max 0.9083 min 0.0153
+corr activation median 0.9999 max 0.9999 min 0.9988
+corr spectrum median 1.0000 max 1.0000 min 0.9992

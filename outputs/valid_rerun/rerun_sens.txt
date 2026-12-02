@@ -1,0 +1,27 @@
+sens c20 base attempt 0 seed 20001 b 100 e 500 ok False
+sens c14 base attempt 0 seed 14001 b 100 e 500 ok False
+sens c20 base attempt 1 seed 120001 b 120 e 132 ok True
+sens c14 base attempt 1 seed 114001 b 130 e 142 ok True
+sens c14 grid20 attempt 0 seed 14001 b 100 e 500 ok False
+sens c14 grid20 attempt 1 seed 114001 b 130 e 142 ok True
+sens c1 sqrt attempt 0 seed 1001 b 100 e 500 ok False
+sens c1 sqrt attempt 1 seed 101001 b 112 e 124 ok True
+sens c7 sqrt attempt 0 seed 7001 b 100 e 500 ok False
+sens c7 sqrt attempt 1 seed 107001 b 140 e 152 ok True
+sens c10 sqrt attempt 0 seed 10001 b 100 e 500 ok False
+sens c17 sqrt attempt 0 seed 17001 b 100 e 500 ok False
+sens c17 sqrt attempt 1 seed 117001 b 130 e 142 ok True
+sens c10 sqrt attempt 1 seed 110001 b 100 e 500 ok False
+sens c18 sqrt attempt 0 seed 18001 b 100 e 500 ok False
+sens c10 sqrt attempt 2 seed 210001 b 100 e 500 ok False
+sens c18 sqrt attempt 1 seed 118001 b 112 e 124 ok True
+sens c10 sqrt attempt 3 seed 310001 b 120 e 132 ok True
+sens c19 sqrt attempt 0 seed 19001 b 100 e 500 ok False
+sens c20 sqrt attempt 0 seed 20001 b 100 e 500 ok False
+sens c20 sqrt attempt 1 seed 120001 b 112 e 124 ok True
+sens c19 sqrt attempt 1 seed 119001 b 100 e 500 ok False
+sens c19 sqrt attempt 2 seed 219001 b 100 e 500 ok False
+sens c19 sqrt attempt 3 seed 319001 b 100 e 500 ok False
+sens c19 sqrt attempt 4 seed 419001 b 120 e 132 ok True
+stage done sens
+exit 0

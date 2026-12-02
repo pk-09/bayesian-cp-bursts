@@ -1,0 +1,75 @@
+full rule best F1 0.506 at 5.6 x median
+full oracle best F1 0.568 at 5.7 x median
+nolag rule best F1 0.494 at 7.2 x median
+nolag oracle best F1 0.558 at 6.5 x median
+nmf rule best F1 0.492 at 6.8 x median
+nmf oracle best F1 0.560 at 6.0 x median
+bp - best F1 0.567 at 2.6 x median
+   cond method    sel  mult  precision  recall  false_per_min  onset_err  onset_abs  offset_err  offset_abs  dur_err  split  merge  n_true  n_det
+  mixed   full   rule   5.6      0.609   0.432          9.436     19.777     33.848     -20.608      37.547  -39.810  0.060  0.000     664    471
+  mixed   full oracle   5.7      0.693   0.482          7.282     11.733     37.231     -18.179      42.263  -32.226  0.066  0.000     664    462
+  mixed  nolag   rule   7.2      0.602   0.419          9.436     29.498     37.751     -34.020      40.765  -65.598  0.066  0.000     664    462
+  mixed  nolag oracle   6.5      0.642   0.492          9.333     18.447     41.226     -33.271      46.116  -58.728  0.080  0.000     664    509
+  mixed    nmf   rule   6.8      0.610   0.413          8.974     29.573     38.411     -33.121      40.207  -66.126  0.063  0.000     664    449
+  mixed    nmf oracle   6.0      0.627   0.506         10.256     17.458     40.580     -26.543      44.285  -56.284  0.090  0.000     664    536
+  mixed     bp      -   2.6      0.536   0.601         17.692     30.773     41.456     -41.116      55.247  -83.682  0.252  0.000     664    744
+  close   full   rule   5.6      0.945   0.547          1.949      1.692     19.885      -5.913      19.765   -8.683  0.013  0.006    1184    686
+  close   full oracle   5.7      0.952   0.589          1.795      1.413     20.174      -6.645      19.507  -10.548  0.008  0.004    1184    732
+  close  nolag   rule   7.2      0.969   0.476          0.923      7.626     19.909     -12.794      19.934  -21.463  0.007  0.003    1184    582
+  close  nolag oracle   6.5      0.949   0.561          1.846      6.367     19.656     -11.294      20.497  -19.939  0.010  0.004    1184    700
+  close    nmf   rule   6.8      0.967   0.491          1.026      7.649     20.122     -12.138      19.589  -20.861  0.008  0.005    1184    601
+  close    nmf oracle   6.0      0.942   0.601          2.256      5.528     20.122     -10.529      20.275  -18.240  0.011  0.004    1184    755
+  close     bp      -   2.6      0.846   0.502          5.538      8.662     22.253     -10.472      23.131  -23.054  0.021  0.004    1184    702
+overlap   full   rule   5.6      0.918   0.613          1.641     16.347     28.928     -20.327      30.783  -38.099  0.024  0.000     586    391
+overlap   full oracle   5.7      0.922   0.602          1.538     16.347     29.051     -20.429      30.553  -38.430  0.026  0.000     586    383
+overlap  nolag   rule   7.2      0.923   0.531          1.333     24.857     32.585     -27.293      33.203  -55.859  0.024  0.000     586    337
+overlap  nolag oracle   6.5      0.888   0.606          2.308     24.235     32.212     -25.978      32.434  -52.104  0.043  0.000     586    400
+overlap    nmf   rule   6.8      0.927   0.541          1.282     24.811     32.522     -26.260      31.600  -54.780  0.020  0.000     586    342
+overlap    nmf oracle   6.0      0.882   0.640          2.564     23.507     31.054     -24.255      31.388  -46.462  0.039  0.000     586    425
+overlap     bp      -   2.6      0.636   0.715         12.308     20.787     31.420     -26.209      38.686  -48.228  0.126  0.000     586    659
+null_ap   full   rule   5.6      0.000     NaN         18.154        NaN        NaN         NaN         NaN      NaN    NaN  0.000       0    177
+null_ap  nolag   rule   7.2      0.000     NaN         16.513        NaN        NaN         NaN         NaN      NaN    NaN  0.000       0    161
+null_ap    nmf   rule   6.8      0.000     NaN         17.128        NaN        NaN         NaN         NaN      NaN    NaN  0.000       0    167
+null_ap     bp      -   2.6      0.000     NaN         17.538        NaN        NaN         NaN         NaN      NaN    NaN  0.000       0    171
+null_nb   full   rule   5.6      0.000     NaN         30.564        NaN        NaN         NaN         NaN      NaN    NaN  0.000       0    298
+null_nb  nolag   rule   7.2      0.000     NaN         22.769        NaN        NaN         NaN         NaN      NaN    NaN  0.000       0    222
+null_nb    nmf   rule   6.8      0.000     NaN         23.897        NaN        NaN         NaN         NaN      NaN    NaN  0.000       0    233
+null_nb     bp      -   2.6      0.000     NaN         13.641        NaN        NaN         NaN         NaN      NaN    NaN  0.000       0    133
+null_tr   full   rule   5.6      0.000     NaN         14.462        NaN        NaN         NaN         NaN      NaN    NaN  0.000       0    141
+null_tr  nolag   rule   7.2      0.000     NaN         11.487        NaN        NaN         NaN         NaN      NaN    NaN  0.000       0    112
+null_tr    nmf   rule   6.8      0.000     NaN         12.205        NaN        NaN         NaN         NaN      NaN    NaN  0.000       0    119
+null_tr     bp      -   2.6      0.000     NaN         19.282        NaN        NaN         NaN         NaN      NaN    NaN  0.000       0    188
+
+Recall by amp
+amp              0.6    1.0    1.5
+method sel                        
+bp     -       0.276  0.619  0.897
+full   oracle  0.263  0.493  0.683
+       rule    0.240  0.462  0.589
+nmf    oracle  0.295  0.520  0.696
+       rule    0.203  0.439  0.589
+nolag  oracle  0.276  0.507  0.688
+       rule    0.212  0.444  0.594
+
+Recall by durbin
+durbin         50-150  150-300  300-500
+method sel                             
+bp     -        0.366    0.574    0.758
+full   oracle   0.327    0.500    0.554
+       rule     0.333    0.417    0.502
+nmf    oracle   0.333    0.533    0.580
+       rule     0.320    0.393    0.483
+nolag  oracle   0.320    0.512    0.572
+       rule     0.320    0.405    0.487
+
+Recall by fbin
+fbin           13-18  18-24  24-30
+method sel                        
+bp     -       0.637  0.597  0.574
+full   oracle  0.448  0.588  0.409
+       rule    0.050  0.372  0.814
+nmf    oracle  0.453  0.619  0.443
+       rule    0.050  0.341  0.789
+nolag  oracle  0.438  0.602  0.435
+       rule    0.050  0.350  0.797
+exit 0

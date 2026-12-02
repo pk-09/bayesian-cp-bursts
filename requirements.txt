@@ -1,0 +1,7 @@
+# versions used for the paper's Python analyses
+numpy>=2.0        # 2.5.3 used
+scipy>=1.13       # 1.18.1 used
+matplotlib>=3.8   # 3.11.2 used
+pandas>=2.0       # 3.0.5 used
+# HMM comparison only, in a separate environment:
+# osl-dynamics==2.3.0  (TensorFlow 2.19)

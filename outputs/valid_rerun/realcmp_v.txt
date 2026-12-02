@@ -1,0 +1,14 @@
+== nolag vs full ==  group multiplier 4.3 (full 4.1), mean r 0.77 (full 0.78)
+ beta time-factor corr with full: median 0.994 (min 0.773)
+ bursts: full 78.7+-26.2, nolag 105.1+-31.8, across-control r 0.932
+ median duration ms: full 128.5, nolag 109.2, r 0.794, paired diff -19.3
+ peak freq: identical in 21/23, mean |diff| 0.17 Hz
+ onset agreement +-50ms: full bursts found by nolag 0.988, nolag bursts found by full 0.747
+== nmf vs full ==  group multiplier 4.3 (full 4.1), mean r 0.77 (full 0.78)
+ beta time-factor corr with full: median 0.995 (min 0.988)
+ bursts: full 78.7+-26.2, nmf 91.9+-30.4, across-control r 0.977
+ median duration ms: full 128.5, nmf 110.7, r 0.815, paired diff -17.8
+ peak freq: identical in 23/23, mean |diff| 0.00 Hz
+ onset agreement +-50ms: full bursts found by nmf 0.992, nmf bursts found by full 0.858
+nolag with the full-method multiplier: bursts 115.2 onset agreement [0.987 0.68 ]
+nmf with the full-method multiplier: bursts 101.4 onset agreement [0.999 0.778]

@@ -1,0 +1,7 @@
+rate  real   40.36±13.42  null   38.95±13.94  real>null-mean 11/23  real>all-5 8/23  p 0.52
+p99   real    6.92±1.40  null    6.06±1.01  real>null-mean 17/23  real>all-5 14/23  p 0.0021
+p999  real   11.50±3.04  null    8.98±1.74  real>null-mean 21/23  real>all-5 17/23  p 0.00025
+mx    real   15.27±6.24  null   11.16±2.15  real>null-mean 20/23  real>all-5 14/23  p 0.0003
+dur   real  128.52±16.54  null  115.80±12.21  real>null-mean 22/23  real>all-5 15/23  p 4.8e-07
+calibrated (99th pct of pooled surrogates): {'real': np.float64(14.181), 'real_sd': np.float64(6.995), 'null': np.float64(10.488), 'null_sd': np.float64(1.157), 'n_gt': 15, 'p': 0.021, 'excess': 3.692}
+surrogates with beta comp: 115 / 115

@@ -1,0 +1,16 @@
+control 13 new seeds: (burn-in, stop) = [(120, 132), (120, 132), (120, 132), (112, 124), (140, 152)]
+control 14 new seeds: (burn-in, stop) = [(120, 132), (120, 132), (120, 132), (112, 124), (100, 500)]
+control 17 new seeds: (burn-in, stop) = [(120, 132), (120, 132), (128, 140), (112, 124), (140, 152)]
+python seed (14, 14001) burn-in 100 stop 500
+   at iteration 150 Geweke z (lambda1-3, tau): [ 5.3 -2.1 -1.9 -0.8]
+   at iteration 250 Geweke z (lambda1-3, tau): [  6.1 -19.   -3.8 -12.6]
+   at iteration 350 Geweke z (lambda1-3, tau): [ 16.6 -23.8  -9.9 -48.6]
+   at iteration 500 Geweke z (lambda1-3, tau): [ 24.8 -26.7 -12.6 -89.1]
+   tau: mean of iterations 101-150 %.6g, 451-500 %.6g; lambda drift [ 0.0474 -0.0398 -0.0133]
+python seed (17, 17003) burn-in 100 stop 500
+   at iteration 150 Geweke z (lambda1-3, tau): [-21.2 -16.   18.  -24.9]
+   at iteration 250 Geweke z (lambda1-3, tau): [-13.9  -4.2   6.4  -7.7]
+   at iteration 350 Geweke z (lambda1-3, tau): [-7.9 -1.9  5.2 -4.6]
+   at iteration 500 Geweke z (lambda1-3, tau): [-4.7 -1.8  3.6 -3.1]
+   tau: mean of iterations 101-150 %.6g, 451-500 %.6g; lambda drift [-0.0335 -0.0192  0.0093]
+exit 0

@@ -1,0 +1,11 @@
+selected 4.1 mean r 0.778 | n contributing: min 23 at 1.0; all 23 for multipliers 1.0-6.0
+mean r at 3.3/4.1/4.3/5.0:  [np.float64(0.751), np.float64(0.778), np.float64(0.759), np.float64(0.73)]  within 0.01 of max for multipliers 3.8 - 4.2
+multiplier 3.3: rate 61.0±15.9/min, duration 129.4±15.2 ms
+multiplier 4.1: rate 40.4±13.4/min, duration 128.5±16.5 ms
+multiplier 4.3: rate 36.2±12.8/min, duration 128.0±15.9 ms
+LOO: multipliers [np.float64(4.0), np.float64(4.1)] ; held-out rate change max |4.10|/min, duration change max |1.8| ms
+split: first half selects 3.5 (r 0.755); second half own optimum 4.0 (r 0.784); transferred multiplier on second half: r 0.742
+second-half rate with transferred vs own multiplier: 56.2 vs 43.2/min
+Hilbert envelope: selected 2.0 x median (mean r 0.828)
+envelope rate 99.2/min vs factor 40.4/min; factor events matched by envelope events 0.76, envelope events matched by factor events 0.31, F1 0.43 (onsets within 50 ms)
+exit 0

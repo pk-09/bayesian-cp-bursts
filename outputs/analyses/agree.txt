@@ -1,0 +1,10 @@
+all run pairs (n=69): spectral r median 1.0000 min 0.674; same peak 94.2%; temporal r median 0.9997 min 0.740; event onset F1 median 0.991 min 0.532; Jaccard median 0.980 min 0.308; |diff in burst count| median 1 max 34
+pairs of averaged runs (n=64): spectral r median 1.0000 min 0.999; same peak 100.0%; temporal r median 0.9997 min 0.999; event onset F1 median 0.991 min 0.970; Jaccard median 0.980 min 0.941; |diff in burst count| median 1 max 4
+per control (worst averaged pair): F1<0.95 in 0 controls; temporal r<0.99 in 0
+      spec    temp      f1     jac
+c                                 
+19  1.0000  0.9995  0.9697  0.9697
+8   1.0000  0.9997  0.9710  0.9709
+11  1.0000  0.9995  0.9744  0.9624
+20  0.9999  0.9998  0.9754  0.9730
+exit 0

@@ -1,0 +1,60 @@
+best run 1 FE [22.4674, 22.4706, 22.4691] burst state 0
+state peak (>=3 Hz): [9.5, 3.0, 3.0]  beta-band power: [0.0426 0.0254 0.0095]
+burst-state beta peak per control (13-30 Hz): median 15.5
+run agreement of burst-state probability (median over controls) per pair: [0.247 0.831 0.436]
+HMM burst rate /min 53.8 +- 15.4 (median 56.9) | full method 40.4 +- 13.4
+HMM mean lifetime ms 312.4 +- 67.4 (median 307.0)
+HMM fractional occupancy of burst state 29.2 +- 12.0 (median 26.7) %
+full-method onsets found by HMM (+-50 ms): median 0.15; HMM onsets found by full: median 0.12; F1 median 0.14 (range 0.02-0.23)
+corr(HMM burst-state probability, full-method beta activation): median 0.30 (range 0.20-0.45)
+across-control corr of rates HMM vs full: 0.17
+
+=== K=3: best run 1, FE [22.4674, 22.4706, 22.4691]
+ state peak 3-40 Hz: [9.5, 3.0, 3.0]
+ local beta maximum: [16.0, 18.5, 20.5]
+ rel. beta power: [1.07 1.14 0.76]
+ [abs] burst state 0 (peak 9.5 Hz, beta max 13.0 Hz, local beta max 16.0): run agreement [0.25 0.83 0.44]; rate 53.8+-15.4/min (r with full 0.17); lifetime 312 ms; onset F1 with full median 0.14; corr with full beta activation median 0.30 (max 0.45)
+ [rel] burst state 1 (peak 3.0 Hz, beta max 18.5 Hz, local beta max 18.5): run agreement [-0.28 -0.22  0.3 ]; rate 73.1+-12.0/min (r with full -0.06); lifetime 271 ms; onset F1 with full median 0.06; corr with full beta activation median 0.06 (max 0.27)
+
+=== K=4: best run 3, FE [22.3548, 22.3519, 22.3109]
+ state peak 3-40 Hz: [16.0, 3.0, 8.5, 3.0]
+ local beta maximum: [16.0, 23.0, 18.0, 20.0]
+ rel. beta power: [1.25 0.94 0.93 0.86]
+ [abs] burst state 0 (peak 16.0 Hz, beta max 16.0 Hz, local beta max 16.0): run agreement [0.71 0.69 0.66]; rate 43.6+-16.7/min (r with full 0.28); lifetime 263 ms; onset F1 with full median 0.18; corr with full beta activation median 0.43 (max 0.50)
+ [rel] burst state 0 (peak 16.0 Hz, beta max 16.0 Hz, local beta max 16.0): run agreement [0.71 0.69 0.66]; rate 43.6+-16.7/min (r with full 0.28); lifetime 263 ms; onset F1 with full median 0.18; corr with full beta activation median 0.43 (max 0.50)
+
+=== K=6: best run 2, FE [22.0741, 22.0741, 22.1211]
+ state peak 3-40 Hz: [3.0, 19.0, 3.0, 3.0, 10.5, 8.5]
+ local beta maximum: [20.5, 19.0, 25.0, 27.0, 16.5, None]
+ rel. beta power: [1.29 1.34 1.03 0.68 1.15 0.66]
+ [abs] burst state 4 (peak 10.5 Hz, beta max 16.5 Hz, local beta max 16.5): run agreement [0.66 0.04 0.19]; rate 36.9+-10.9/min (r with full 0.30); lifetime 249 ms; onset F1 with full median 0.13; corr with full beta activation median 0.26 (max 0.52)
+ [rel] burst state 1 (peak 19.0 Hz, beta max 19.0 Hz, local beta max 19.0): run agreement [0.35 0.19 0.12]; rate 56.2+-18.0/min (r with full 0.34); lifetime 173 ms; onset F1 with full median 0.09; corr with full beta activation median 0.12 (max 0.26)
+
+=== K=8: best run 1, FE [21.9315, 21.9491, 21.9357]
+ state peak 3-40 Hz: [22.5, 18.0, 3.0, 21.5, 10.5, 3.0, 3.0, 8.5]
+ local beta maximum: [22.5, 18.0, 23.5, 21.5, None, 18.0, 28.5, None]
+ rel. beta power: [1.35 1.4  0.87 1.38 1.04 1.04 0.6  0.6 ]
+ [abs] burst state 4 (peak 10.5 Hz, beta max 13.0 Hz, local beta max None): run agreement [0.81 0.72 0.74]; rate 27.2+-9.2/min (r with full 0.07); lifetime 210 ms; onset F1 with full median 0.11; corr with full beta activation median 0.16 (max 0.44)
+ [rel] burst state 1 (peak 18.0 Hz, beta max 18.0 Hz, local beta max 18.0): run agreement [0.11 0.39 0.13]; rate 46.1+-15.7/min (r with full 0.31); lifetime 154 ms; onset F1 with full median 0.05; corr with full beta activation median -0.05 (max 0.40)
+K=4: state peaks [16.0, 3.0, 8.5, 3.0]
+   state 0 (16.0 Hz): onset F1 0.18, corr 0.43, rate 43.6/min
+   state 1 (3.0 Hz): onset F1 0.01, corr -0.21, rate 61.9/min
+   state 2 (8.5 Hz): onset F1 0.05, corr -0.12, rate 64.6/min
+   state 3 (3.0 Hz): onset F1 0.02, corr -0.08, rate 58.6/min
+K=6: state peaks [3.0, 19.0, 3.0, 3.0, 10.5, 8.5]
+   state 0 (3.0 Hz): onset F1 0.04, corr 0.05, rate 56.4/min
+   state 1 (19.0 Hz): onset F1 0.09, corr 0.12, rate 56.2/min
+   state 2 (3.0 Hz): onset F1 0.06, corr 0.05, rate 42.2/min
+   state 3 (3.0 Hz): onset F1 0.00, corr -0.26, rate 50.0/min
+   state 4 (10.5 Hz): onset F1 0.13, corr 0.26, rate 36.9/min
+   state 5 (8.5 Hz): onset F1 0.00, corr -0.22, rate 51.4/min
+K=8: state peaks [22.5, 18.0, 3.0, 21.5, 10.5, 3.0, 3.0, 8.5]
+   state 0 (22.5 Hz): onset F1 0.18, corr 0.34, rate 40.4/min
+   state 1 (18.0 Hz): onset F1 0.05, corr -0.05, rate 46.1/min
+   state 2 (3.0 Hz): onset F1 0.03, corr -0.01, rate 35.7/min
+   state 3 (21.5 Hz): onset F1 0.04, corr 0.03, rate 47.3/min
+   state 4 (10.5 Hz): onset F1 0.11, corr 0.16, rate 27.2/min
+   state 5 (3.0 Hz): onset F1 0.02, corr -0.06, rate 47.2/min
+   state 6 (3.0 Hz): onset F1 0.00, corr -0.26, rate 44.9/min
+   state 7 (8.5 Hz): onset F1 0.00, corr -0.17, rate 45.6/min
+   union of beta-peaked states [0, 1, 3]: onset F1 0.11, corr 0.29, rate 88.3/min

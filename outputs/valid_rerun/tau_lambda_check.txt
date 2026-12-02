@@ -1,0 +1,2 @@
+tau median 0.0095 range 0.0013-0.0958; control 2 0.0137 (RMSE 8.55), control 14 0.0128 (RMSE 8.84)
+lambda (approx. conditional mean) median 0.77 range 0.50-1.18

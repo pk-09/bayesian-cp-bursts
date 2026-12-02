@@ -1,0 +1,19 @@
+python/diag_an.py:50: RuntimeWarning: All-NaN axis encountered
+  et = np.nanmin([ess_raw(split((ch <= q05).astype(float))), ess_raw(split((ch >= q95).astype(float)))])
+==== window: first 13 post-burn-in draws per chain, 3 chains ====
+tau      controls 23: R-hat median 1.052 max 1.795 (>1.01 in 15); ESS bulk median 45 min 5; ESS tail median 51 min 15; MCSE median 7.97e-07 max 0.00046
+centroid controls 23: R-hat median 1.229 max 2.773 (>1.01 in 22); ESS bulk median 10 min 4; ESS tail median 15 min 15; MCSE median 0.00202 max 0.227
+rate     controls 23: R-hat median 1.042 max 2.293 (>1.01 in 17); ESS bulk median 34 min 4; ESS tail median 37 min 5; MCSE median 0.18 max 7.56
+dur      controls 23: R-hat median 1.024 max 2.296 (>1.01 in 17); ESS bulk median 42 min 4; ESS tail median 41 min 15; MCSE median 0.278 max 7.21
+normalized z-entries (5497): R-hat median 1.054, 95th pct 1.722, max 3.279; ESS bulk median 35, 5th pct 5; relative MCSE median 1.64%, 95th pct 17.24%
+normalized b-entries (828): R-hat median 1.128, 95th pct 2.542, max 3.384; ESS bulk median 19, 5th pct 4; relative MCSE median 0.19%, 95th pct 21.57%
+controls with R-hat > 1.05 for burst rate: [4, 5, 7, 9, 11, 12, 14, 17, 18, 20, 21]
+==== window: first 200 post-burn-in draws per chain, 3 chains ====
+tau      controls 23: R-hat median 1.002 max 2.067 (>1.01 in 5); ESS bulk median 553 min 4; ESS tail median 553 min 13; MCSE median 2.27e-07 max 0.00047
+centroid controls 23: R-hat median 1.016 max 2.749 (>1.01 in 17); ESS bulk median 160 min 3; ESS tail median 302 min 11; MCSE median 0.000535 max 0.23
+rate     controls 23: R-hat median 1.002 max 2.407 (>1.01 in 6); ESS bulk median 503 min 4; ESS tail median 511 min 10; MCSE median 0.0437 max 7.83
+dur      controls 23: R-hat median 1.002 max 1.997 (>1.01 in 4); ESS bulk median 524 min 4; ESS tail median 525 min 11; MCSE median 0.0679 max 7.42
+normalized z-entries (5497): R-hat median 1.003, 95th pct 1.658, max 2.509; ESS bulk median 471, 5th pct 5; relative MCSE median 0.42%, 95th pct 11.07%
+normalized b-entries (828): R-hat median 1.009, 95th pct 1.699, max 3.427; ESS bulk median 255, 5th pct 5; relative MCSE median 0.05%, 95th pct 17.68%
+controls with R-hat > 1.05 for burst rate: [7, 11, 14, 20]
+exit 0

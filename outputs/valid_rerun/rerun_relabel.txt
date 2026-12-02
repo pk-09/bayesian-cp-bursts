@@ -1,0 +1,8 @@
+relabel c14 attempt 0 seed 14001 b 100 e 500 ok False
+relabel c20 attempt 0 seed 20001 b 100 e 500 ok False
+relabel c14 attempt 1 seed 114001 b 130 e 142 ok True
+relabel c20 attempt 1 seed 120001 b 120 e 132 ok True
+relabel 14 {'b': 130, 'e': 142, 'draws': 13, 'nonid': 0, 'attempts': 2, 'seed': 114001, 'ok': True}
+relabel 20 {'b': 120, 'e': 132, 'draws': 13, 'nonid': 0, 'attempts': 2, 'seed': 120001, 'ok': True}
+stage done relabel
+exit 0

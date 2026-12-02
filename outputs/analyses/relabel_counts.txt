@@ -1,0 +1,25 @@
+control 1: burn-in 160, stop 172, retained draws 13, non-identity 0
+control 2: burn-in 120, stop 132, retained draws 13, non-identity 0
+control 3: burn-in 120, stop 132, retained draws 13, non-identity 0
+control 4: burn-in 194, stop 206, retained draws 13, non-identity 0
+control 5: burn-in 140, stop 152, retained draws 13, non-identity 0
+control 6: burn-in 124, stop 136, retained draws 13, non-identity 0
+control 7: burn-in 120, stop 132, retained draws 13, non-identity 0
+control 8: burn-in 120, stop 132, retained draws 13, non-identity 0
+control 9: burn-in 120, stop 132, retained draws 13, non-identity 0
+control 10: burn-in 114, stop 126, retained draws 13, non-identity 0
+control 11: burn-in 120, stop 132, retained draws 13, non-identity 0
+control 12: burn-in 120, stop 132, retained draws 13, non-identity 0
+control 13: burn-in 114, stop 126, retained draws 13, non-identity 0
+control 14: burn-in 100, stop 500, retained draws 401, non-identity 0
+control 15: burn-in 112, stop 124, retained draws 13, non-identity 0
+control 16: burn-in 120, stop 132, retained draws 13, non-identity 0
+control 17: burn-in 120, stop 132, retained draws 13, non-identity 0
+control 18: burn-in 140, stop 152, retained draws 13, non-identity 0
+control 19: burn-in 112, stop 124, retained draws 13, non-identity 0
+control 20: burn-in 100, stop 500, retained draws 401, non-identity 0
+control 21: burn-in 120, stop 132, retained draws 13, non-identity 0
+control 22: burn-in 150, stop 162, retained draws 13, non-identity 0
+control 23: burn-in 112, stop 124, retained draws 13, non-identity 0
+within-run label switching: 0 of 1075 retained draws needed a non-identity permutation; draws per run median 13
+exit 0

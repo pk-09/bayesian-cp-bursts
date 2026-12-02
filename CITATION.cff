@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Bayesian CP Tensor Decomposition Framework for Resting-State M/EEG Burst Analysis: code"
+authors:
+  - family-names: Kishore
+    given-names: Pratheek
+    email: kishorep@tcd.ie
+    affiliation: "School of Mathematics, Trinity College Dublin"
+  - family-names: Nascimento Costa
+    given-names: Gabriel
+  - family-names: Metzger
+    given-names: Marjorie
+  - family-names: Muthuraman
+    given-names: Muthuraman
+  - family-names: Nasseroleslami
+    given-names: Bahman
+  - family-names: Soodhalter
+    given-names: Kirk M.
+license: MIT

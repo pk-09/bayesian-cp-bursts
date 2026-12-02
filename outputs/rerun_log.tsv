@@ -1,0 +1,574 @@
+nolag_real c2 r3	0	2003	100	500	False
+nolag_real c5 r1	0	5001	100	500	False
+nolag_real c2 r3	1	102003	120	132	True
+nolag_real c5 r1	1	105001	410	422	True
+nolag_real c6 r2	0	6002	100	500	False
+nolag_real c6 r2	1	106002	140	152	True
+nolag_real c7 r1	0	7001	100	500	False
+nolag_real c7 r1	1	107001	120	132	True
+nolag_real c11 r2	0	11002	100	500	False
+nolag_real c12 r2	0	12002	100	500	False
+nolag_real c12 r2	1	112002	120	132	True
+nolag_real c11 r2	1	111002	100	500	False
+nolag_real c11 r2	2	211002	120	132	True
+nolag_real c14 r3	0	14003	100	500	False
+nolag_real c14 r3	1	114003	112	124	True
+nolag_real c17 r1	0	17001	100	500	False
+nolag_real c17 r1	1	117001	120	132	True
+nolag_real c17 r2	0	17002	100	500	False
+nolag_real c17 r2	1	117002	120	132	True
+nolag_real c17 r3	0	17003	100	500	False
+nolag_real c17 r3	1	117003	122	134	True
+nolag_real c18 r3	0	18003	100	500	False
+nolag_real c18 r3	1	118003	140	152	True
+nolag_real c20 r3	0	20003	100	500	False
+nolag_real c20 r3	1	120003	114	126	True
+nolag_real c21 r2	0	21002	100	500	False
+nolag_real c21 r2	1	121002	114	126	True
+nolag_real c21 r3	0	21003	100	500	False
+nolag_real c22 r1	0	22001	100	500	False
+nolag_real c21 r3	1	121003	100	500	False
+nolag_real c21 r3	2	221003	154	166	True
+nolag_real c22 r1	1	122001	100	500	False
+nolag_real c22 r1	2	222001	100	500	False
+nolag_real c22 r1	3	322001	100	500	False
+nolag_real c22 r1	4	422001	120	132	True
+bench mixed 3 nolag	0	4	100	500	False
+bench mixed 9 nolag	0	10	100	500	False
+bench mixed 9 nolag	1	100010	140	380	True
+bench mixed 3 nolag	1	100004	100	500	False
+bench mixed 3 nolag	2	200004	120	266	True
+bench close 0 nolag	0	1	160	500	False
+bench close 1 nolag	0	2	116	500	False
+bench close 0 nolag	1	100001	122	500	False
+bench close 1 nolag	1	100002	100	500	False
+bench close 0 nolag	2	200001	112	500	False
+bench close 1 nolag	2	200002	116	500	False
+bench close 0 nolag	3	300001	174	500	False
+bench close 0 nolag	4	400001	120	500	False
+bench close 1 nolag	3	300002	100	500	False
+bench close 0 nolag	5	500001	100	500	False
+bench close 1 nolag	4	400002	120	500	False
+bench close 0 nolag	6	600001	112	500	False
+bench close 1 nolag	5	500002	112	500	False
+bench close 1 nolag	6	600002	120	500	False
+bench close 0 nolag	7	700001	130	500	False
+bench close 0 nolag	8	800001	140	500	False
+bench close 1 nolag	7	700002	120	500	False
+bench close 0 nolag	9	900001	120	500	False
+bench close 1 nolag	8	800002	100	500	False
+bench close 0 nolag	10	1000001	100	500	False
+bench close 1 nolag	9	900002	116	500	False
+bench close 2 nolag	0	3	120	500	False
+bench close 1 nolag	10	1000002	130	500	False
+bench close 3 nolag	0	4	100	500	False
+bench close 2 nolag	1	100003	180	500	False
+bench close 2 nolag	2	200003	250	500	False
+bench close 3 nolag	1	100004	120	500	False
+bench close 2 nolag	3	300003	122	500	False
+bench close 3 nolag	2	200004	120	500	False
+bench close 2 nolag	4	400003	100	500	False
+bench close 2 nolag	5	500003	140	500	False
+bench close 3 nolag	3	300004	130	500	False
+bench close 2 nolag	6	600003	100	500	False
+bench close 3 nolag	4	400004	112	500	False
+bench close 2 nolag	7	700003	150	500	False
+bench close 2 nolag	8	800003	130	500	False
+bench close 3 nolag	5	500004	100	500	False
+bench close 2 nolag	9	900003	114	500	False
+bench close 3 nolag	6	600004	130	500	False
+bench close 2 nolag	10	1000003	114	500	False
+bench close 3 nolag	7	700004	100	500	False
+bench close 4 nolag	0	5	120	500	False
+bench close 3 nolag	8	800004	112	500	False
+bench close 4 nolag	1	100005	130	494	True
+bench close 3 nolag	9	900004	160	500	False
+bench close 5 nolag	0	6	100	500	False
+bench close 3 nolag	10	1000004	112	500	False
+bench close 5 nolag	1	100006	122	500	False
+bench close 6 nolag	0	7	140	500	False
+bench close 5 nolag	2	200006	134	500	False
+bench close 6 nolag	1	100007	112	500	False
+bench close 5 nolag	3	300006	140	500	False
+bench close 6 nolag	2	200007	114	500	False
+bench close 5 nolag	4	400006	120	500	False
+bench close 6 nolag	3	300007	120	500	False
+bench close 5 nolag	5	500006	112	500	False
+bench close 6 nolag	4	400007	100	500	False
+bench close 6 nolag	5	500007	120	500	False
+bench close 5 nolag	6	600006	120	500	False
+bench close 5 nolag	7	700006	132	500	False
+bench close 6 nolag	6	600007	100	500	False
+bench close 5 nolag	8	800006	114	500	False
+bench close 6 nolag	7	700007	130	500	False
+bench close 5 nolag	9	900006	100	500	False
+bench close 6 nolag	8	800007	140	500	False
+bench close 5 nolag	10	1000006	150	500	False
+bench close 6 nolag	9	900007	100	500	False
+bench close 7 nolag	0	8	150	500	False
+bench close 6 nolag	10	1000007	120	500	False
+bench close 7 nolag	1	100008	130	500	False
+bench close 8 nolag	0	9	114	500	False
+bench close 7 nolag	2	200008	220	500	False
+bench close 8 nolag	1	100009	150	500	False
+bench close 7 nolag	3	300008	130	500	False
+bench close 8 nolag	2	200009	100	500	False
+bench close 7 nolag	4	400008	122	500	False
+bench close 7 nolag	5	500008	116	500	False
+bench close 8 nolag	3	300009	130	484	True
+bench close 7 nolag	6	600008	120	500	False
+bench close 9 nolag	0	10	130	500	False
+bench close 7 nolag	7	700008	120	500	False
+bench close 9 nolag	1	100010	170	500	False
+bench close 9 nolag	2	200010	186	500	False
+bench close 7 nolag	8	800008	100	500	False
+bench close 7 nolag	9	900008	132	500	False
+bench close 9 nolag	3	300010	100	500	False
+bench close 7 nolag	10	1000008	120	500	False
+bench close 9 nolag	4	400010	120	500	False
+bench overlap 0 nolag	0	1	160	500	False
+bench close 9 nolag	5	500010	126	500	False
+bench overlap 0 nolag	1	100001	122	372	True
+bench close 9 nolag	6	600010	100	500	False
+bench close 9 nolag	7	700010	100	500	False
+bench close 9 nolag	8	800010	140	500	False
+bench close 9 nolag	9	900010	140	500	False
+bench overlap 1 full	0	2	100	500	False
+bench close 9 nolag	10	1000010	130	500	False
+bench overlap 1 full	1	100002	140	152	True
+bench overlap 2 nolag	0	3	218	500	False
+bench overlap 3 nolag	0	4	100	500	False
+bench overlap 2 nolag	1	100003	122	480	True
+bench overlap 3 nolag	1	100004	120	500	False
+bench overlap 4 nolag	0	5	228	500	False
+bench overlap 3 nolag	2	200004	118	494	True
+bench overlap 4 nolag	1	100005	128	426	True
+bench overlap 5 nolag	0	6	140	500	False
+bench overlap 6 nolag	0	7	130	500	False
+bench overlap 5 nolag	1	100006	126	500	False
+bench overlap 6 nolag	1	100007	112	500	False
+bench overlap 5 nolag	2	200006	134	500	False
+bench overlap 6 nolag	2	200007	120	500	False
+bench overlap 5 nolag	3	300006	150	500	False
+bench overlap 6 nolag	3	300007	120	500	False
+bench overlap 5 nolag	4	400006	112	490	True
+bench overlap 6 nolag	4	400007	100	500	False
+bench overlap 7 nolag	0	8	114	500	False
+bench overlap 6 nolag	5	500007	120	500	False
+bench overlap 7 nolag	1	100008	130	500	False
+bench overlap 6 nolag	6	600007	100	500	False
+bench overlap 7 nolag	2	200008	112	494	True
+bench overlap 9 nolag	0	10	100	500	False
+bench overlap 6 nolag	7	700007	100	500	False
+bench overlap 9 nolag	1	100010	100	500	False
+bench overlap 6 nolag	8	800007	150	500	False
+bench overlap 9 nolag	2	200010	126	434	True
+bench overlap 6 nolag	9	900007	180	500	False
+bench null_ap 0 nolag	0	1	112	500	False
+bench overlap 6 nolag	10	1000007	120	500	False
+bench null_ap 0 nolag	1	100001	100	500	False
+bench null_ap 1 nolag	0	2	120	500	False
+bench null_ap 0 nolag	2	200001	112	500	False
+bench null_ap 1 nolag	1	100002	164	500	False
+bench null_ap 0 nolag	3	300001	122	500	False
+bench null_ap 1 nolag	2	200002	200	500	False
+bench null_ap 0 nolag	4	400001	112	500	False
+bench null_ap 1 nolag	3	300002	100	500	False
+bench null_ap 0 nolag	5	500001	236	500	False
+bench null_ap 1 nolag	4	400002	124	500	False
+bench null_ap 0 nolag	6	600001	120	500	False
+bench null_ap 1 nolag	5	500002	112	500	False
+bench null_ap 0 nolag	7	700001	130	500	False
+bench null_ap 0 nolag	8	800001	100	500	False
+bench null_ap 1 nolag	6	600002	130	500	False
+bench null_ap 0 nolag	9	900001	120	500	False
+bench null_ap 1 nolag	7	700002	120	500	False
+bench null_ap 0 nolag	10	1000001	120	500	False
+bench null_ap 1 nolag	8	800002	130	500	False
+bench null_ap 2 nolag	0	3	100	500	False
+bench null_ap 1 nolag	9	900002	100	500	False
+bench null_ap 2 nolag	1	100003	162	500	False
+bench null_ap 1 nolag	10	1000002	140	500	False
+bench null_ap 2 nolag	2	200003	416	500	False
+bench null_ap 3 nolag	0	4	100	500	False
+bench null_ap 2 nolag	3	300003	100	500	False
+bench null_ap 3 nolag	1	100004	120	500	False
+bench null_ap 2 nolag	4	400003	152	500	False
+bench null_ap 3 nolag	2	200004	120	500	False
+bench null_ap 2 nolag	5	500003	120	500	False
+bench null_ap 3 nolag	3	300004	134	500	False
+bench null_ap 2 nolag	6	600003	100	500	False
+bench null_ap 3 nolag	4	400004	100	500	False
+bench null_ap 2 nolag	7	700003	120	500	False
+bench null_ap 3 nolag	5	500004	100	500	False
+bench null_ap 2 nolag	8	800003	100	500	False
+bench null_ap 3 nolag	6	600004	130	500	False
+bench null_ap 2 nolag	9	900003	130	500	False
+bench null_ap 3 nolag	7	700004	120	500	False
+bench null_ap 2 nolag	10	1000003	100	500	False
+bench null_ap 3 nolag	8	800004	114	500	False
+bench null_ap 4 nolag	0	5	130	500	False
+bench null_ap 3 nolag	9	900004	194	500	False
+bench null_ap 4 nolag	1	100005	100	500	False
+bench null_ap 3 nolag	10	1000004	176	500	False
+bench null_ap 4 nolag	2	200005	142	500	False
+bench null_nb 0 nolag	0	1	100	500	False
+bench null_ap 4 nolag	3	300005	130	500	False
+bench null_nb 0 nolag	1	100001	130	500	False
+bench null_ap 4 nolag	4	400005	100	500	False
+bench null_nb 0 nolag	2	200001	112	500	False
+bench null_ap 4 nolag	5	500005	170	500	False
+bench null_nb 0 nolag	3	300001	122	500	False
+bench null_ap 4 nolag	6	600005	130	500	False
+bench null_nb 0 nolag	4	400001	118	500	False
+bench null_ap 4 nolag	7	700005	116	500	False
+bench null_nb 0 nolag	5	500001	136	500	False
+bench null_ap 4 nolag	8	800005	130	500	False
+bench null_nb 0 nolag	6	600001	140	500	False
+bench null_ap 4 nolag	9	900005	100	500	False
+bench null_nb 0 nolag	7	700001	130	500	False
+bench null_ap 4 nolag	10	1000005	112	500	False
+bench null_nb 0 nolag	8	800001	100	500	False
+bench null_nb 1 nolag	0	2	100	500	False
+bench null_nb 0 nolag	9	900001	120	500	False
+bench null_nb 1 nolag	1	100002	100	500	False
+bench null_nb 0 nolag	10	1000001	100	500	False
+bench null_nb 1 nolag	2	200002	100	500	False
+bench null_nb 2 nolag	0	3	120	500	False
+bench null_nb 1 nolag	3	300002	100	500	False
+bench null_nb 2 nolag	1	100003	120	500	False
+bench null_nb 1 nolag	4	400002	120	500	False
+bench null_nb 2 nolag	2	200003	100	500	False
+bench null_nb 1 nolag	5	500002	100	500	False
+bench null_nb 2 nolag	3	300003	100	500	False
+bench null_nb 1 nolag	6	600002	100	500	False
+bench null_nb 2 nolag	4	400003	100	500	False
+bench null_nb 1 nolag	7	700002	112	500	False
+bench null_nb 2 nolag	5	500003	114	500	False
+bench null_nb 1 nolag	8	800002	120	500	False
+bench null_nb 2 nolag	6	600003	112	500	False
+bench null_nb 1 nolag	9	900002	100	500	False
+bench null_nb 2 nolag	7	700003	100	500	False
+bench null_nb 1 nolag	10	1000002	130	500	False
+bench null_nb 2 nolag	8	800003	100	500	False
+bench null_nb 3 nolag	0	4	100	500	False
+bench null_nb 2 nolag	9	900003	130	500	False
+bench null_nb 3 nolag	1	100004	124	500	False
+bench null_nb 2 nolag	10	1000003	130	500	False
+bench null_nb 3 nolag	2	200004	100	500	False
+bench null_nb 4 nolag	0	5	120	500	False
+bench null_nb 3 nolag	3	300004	120	500	False
+bench null_nb 4 nolag	1	100005	100	500	False
+bench null_nb 3 nolag	4	400004	112	500	False
+bench null_nb 4 nolag	2	200005	170	500	False
+bench null_nb 3 nolag	5	500004	100	500	False
+bench null_nb 4 nolag	3	300005	120	500	False
+bench null_nb 3 nolag	6	600004	280	500	False
+bench null_nb 4 nolag	4	400005	100	500	False
+bench null_nb 3 nolag	7	700004	120	500	False
+bench null_nb 4 nolag	5	500005	180	500	False
+bench null_nb 3 nolag	8	800004	112	500	False
+bench null_nb 4 nolag	6	600005	118	500	False
+bench null_nb 3 nolag	9	900004	126	500	False
+bench null_nb 3 nolag	10	1000004	120	500	False
+bench null_nb 4 nolag	7	700005	100	500	False
+bench null_nb 4 nolag	8	800005	130	500	False
+bench null_tr 0 nolag	0	1	112	500	False
+bench null_nb 4 nolag	9	900005	142	500	False
+bench null_tr 0 nolag	1	100001	100	500	False
+bench null_nb 4 nolag	10	1000005	112	500	False
+bench null_tr 0 nolag	2	200001	112	500	False
+bench null_tr 1 nolag	0	2	134	500	False
+bench null_tr 0 nolag	3	300001	122	500	False
+bench null_tr 1 nolag	1	100002	100	500	False
+bench null_tr 0 nolag	4	400001	114	500	False
+bench null_tr 1 nolag	2	200002	100	500	False
+bench null_tr 0 nolag	5	500001	100	500	False
+bench null_tr 1 nolag	3	300002	100	500	False
+bench null_tr 0 nolag	6	600001	120	500	False
+bench null_tr 1 nolag	4	400002	120	500	False
+bench null_tr 0 nolag	7	700001	120	500	False
+bench null_tr 1 nolag	5	500002	120	500	False
+bench null_tr 0 nolag	8	800001	100	500	False
+bench null_tr 1 nolag	6	600002	130	500	False
+bench null_tr 0 nolag	9	900001	124	500	False
+bench null_tr 1 nolag	7	700002	120	500	False
+bench null_tr 0 nolag	10	1000001	100	500	False
+bench null_tr 1 nolag	8	800002	138	500	False
+bench null_tr 2 nolag	0	3	100	500	False
+bench null_tr 1 nolag	9	900002	112	500	False
+bench null_tr 2 nolag	1	100003	140	500	False
+bench null_tr 1 nolag	10	1000002	140	500	False
+bench null_tr 2 nolag	2	200003	116	500	False
+bench null_tr 3 nolag	0	4	100	500	False
+bench null_tr 2 nolag	3	300003	130	500	False
+bench null_tr 3 nolag	1	100004	120	500	False
+bench null_tr 2 nolag	4	400003	148	500	False
+bench null_tr 3 nolag	2	200004	120	500	False
+bench null_tr 2 nolag	5	500003	140	500	False
+bench null_tr 3 nolag	3	300004	132	500	False
+bench null_tr 2 nolag	6	600003	100	500	False
+bench null_tr 2 nolag	7	700003	120	500	False
+bench null_tr 3 nolag	4	400004	100	500	False
+bench null_tr 2 nolag	8	800003	140	500	False
+bench null_tr 3 nolag	5	500004	100	500	False
+bench null_tr 2 nolag	9	900003	130	500	False
+bench null_tr 3 nolag	6	600004	218	500	False
+bench null_tr 2 nolag	10	1000003	100	500	False
+bench null_tr 3 nolag	7	700004	124	500	False
+bench null_tr 4 nolag	0	5	100	500	False
+bench null_tr 3 nolag	8	800004	112	500	False
+bench null_tr 4 nolag	1	100005	130	500	False
+bench null_tr 3 nolag	9	900004	100	500	False
+bench null_tr 4 nolag	2	200005	152	500	False
+bench null_tr 3 nolag	10	1000004	176	500	False
+bench null_tr 4 nolag	3	300005	128	500	False
+bench null_tr 4 nolag	4	400005	120	500	False
+bench null_tr 4 nolag	5	500005	166	500	False
+bench null_tr 4 nolag	6	600005	130	500	False
+bench null_tr 4 nolag	7	700005	112	500	False
+bench null_tr 4 nolag	8	800005	154	500	False
+bench null_tr 4 nolag	9	900005	100	500	False
+bench null_tr 4 nolag	10	1000005	112	500	False
+simA 1 nolag	0	1	100	500	False
+simA 1 nolag	1	100001	100	500	False
+simA 1 nolag	2	200001	100	500	False
+simA 1 full	0	1	100	500	False
+simA 1 nolag	3	300001	100	500	False
+simA 1 nolag	4	400001	100	500	False
+simA 1 nolag	5	500001	100	500	False
+simA 1 nolag	6	600001	100	500	False
+simA 1 full	1	100001	100	500	False
+simA 1 nolag	7	700001	100	500	False
+simA 1 nolag	8	800001	100	500	False
+simA 1 nolag	9	900001	100	500	False
+simA 1 full	2	200001	100	500	False
+simA 1 nolag	10	1000001	100	500	False
+simA 1 full	3	300001	100	500	False
+simA 2 full	0	1	100	500	False
+simA 1 full	4	400001	100	500	False
+simA 2 full	1	100001	100	500	False
+simA 1 full	5	500001	100	500	False
+simA 2 full	2	200001	100	500	False
+simA 1 full	6	600001	100	500	False
+simA 2 full	3	300001	100	500	False
+simA 2 full	4	400001	100	500	False
+simA 1 full	7	700001	100	500	False
+simA 2 full	5	500001	100	500	False
+simA 1 full	8	800001	100	500	False
+simA 2 full	6	600001	100	500	False
+simA 1 full	9	900001	100	500	False
+simA 2 full	7	700001	100	500	False
+simA 1 full	10	1000001	100	500	False
+simA 2 nolag	0	1	100	500	False
+simA 2 full	8	800001	100	500	False
+simA 2 nolag	1	100001	100	500	False
+simA 2 nolag	2	200001	100	500	False
+simA 2 nolag	3	300001	100	500	False
+simA 2 nolag	4	400001	100	500	False
+simA 2 full	9	900001	100	500	False
+simA 2 nolag	5	500001	100	500	False
+simA 2 nolag	6	600001	100	500	False
+simA 2 nolag	7	700001	100	500	False
+simA 2 full	10	1000001	100	500	False
+simA 2 nolag	8	800001	100	500	False
+simA 2 nolag	9	900001	100	500	False
+simA 2 nolag	10	1000001	100	500	False
+simA 3 full	0	1	100	500	False
+simA 3 nolag	0	1	100	500	False
+simA 3 nolag	1	100001	100	500	False
+simA 3 nolag	2	200001	100	500	False
+simA 3 full	1	100001	100	500	False
+simA 3 nolag	3	300001	100	500	False
+simA 3 nolag	4	400001	100	500	False
+simA 3 nolag	5	500001	100	500	False
+simA 3 full	2	200001	100	500	False
+simA 3 nolag	6	600001	100	500	False
+simA 3 nolag	7	700001	100	500	False
+simA 3 nolag	8	800001	100	500	False
+simA 3 nolag	9	900001	100	500	False
+simA 3 full	3	300001	100	500	False
+simA 3 nolag	10	1000001	100	500	False
+simB 1 full	0	1	120	152	True
+simB 1 nolag	0	1	160	500	False
+simA 3 full	4	400001	100	500	False
+simB 1 nolag	1	100001	122	500	False
+simB 1 nolag	2	200001	112	500	False
+simB 1 nolag	3	300001	172	500	False
+simB 1 nolag	4	400001	112	500	False
+simA 3 full	5	500001	100	500	False
+simB 1 nolag	5	500001	180	500	False
+simB 1 nolag	6	600001	114	500	False
+simB 1 nolag	7	700001	114	500	False
+simA 3 full	6	600001	100	500	False
+simB 1 nolag	8	800001	100	500	False
+simB 1 nolag	9	900001	120	500	False
+simB 1 nolag	10	1000001	100	500	False
+simA 3 full	7	700001	100	500	False
+simB 2 full	0	1	120	186	True
+simB 2 nolag	0	1	100	500	False
+simB 2 nolag	1	100001	100	500	False
+simB 2 nolag	2	200001	112	500	False
+simA 3 full	8	800001	100	500	False
+simB 2 nolag	3	300001	122	500	False
+simB 2 nolag	4	400001	150	500	False
+simB 2 nolag	5	500001	100	500	False
+simA 3 full	9	900001	100	500	False
+simB 2 nolag	6	600001	100	500	False
+simB 2 nolag	7	700001	114	500	False
+simB 2 nolag	8	800001	100	500	False
+simB 2 nolag	9	900001	120	500	False
+simA 3 full	10	1000001	100	500	False
+simB 2 nolag	10	1000001	100	500	False
+simB 3 full	0	1	120	158	True
+simB 3 nolag	0	1	100	500	False
+simB 4 full	0	1	120	180	True
+simB 3 nolag	1	100001	122	500	False
+simB 4 nolag	0	1	160	500	False
+simB 3 nolag	2	200001	112	500	False
+simB 4 nolag	1	100001	100	500	False
+simB 3 nolag	3	300001	130	500	False
+simB 4 nolag	2	200001	112	500	False
+simB 3 nolag	4	400001	120	500	False
+simB 4 nolag	3	300001	122	500	False
+simB 3 nolag	5	500001	142	500	False
+simB 4 nolag	4	400001	112	500	False
+simB 3 nolag	6	600001	112	500	False
+simB 4 nolag	5	500001	142	500	False
+simB 3 nolag	7	700001	114	500	False
+simB 4 nolag	6	600001	120	500	False
+simB 3 nolag	8	800001	140	500	False
+simB 4 nolag	7	700001	114	500	False
+simB 3 nolag	9	900001	120	500	False
+simB 4 nolag	8	800001	100	500	False
+simB 3 nolag	10	1000001	100	500	False
+simB 4 nolag	9	900001	120	500	False
+simB 4 nolag	10	1000001	100	500	False
+simB 5 full	0	1	120	182	True
+simB 5 nolag	0	1	100	500	False
+simB 6 full	0	1	120	184	True
+simB 5 nolag	1	100001	100	500	False
+simB 5 nolag	2	200001	112	500	False
+simB 6 nolag	0	1	100	500	False
+simB 5 nolag	3	300001	186	500	False
+simB 6 nolag	1	100001	100	500	False
+simB 5 nolag	4	400001	150	500	False
+simB 6 nolag	2	200001	112	500	False
+simB 5 nolag	5	500001	200	500	False
+simB 6 nolag	3	300001	138	500	False
+simB 5 nolag	6	600001	112	500	False
+simB 6 nolag	4	400001	112	500	False
+simB 5 nolag	7	700001	114	500	False
+simB 6 nolag	5	500001	280	500	False
+simB 5 nolag	8	800001	100	500	False
+simB 6 nolag	6	600001	118	500	False
+simB 5 nolag	9	900001	120	500	False
+simB 6 nolag	7	700001	114	500	False
+simB 5 nolag	10	1000001	100	500	False
+simB 6 nolag	8	800001	150	500	False
+simB 6 nolag	9	900001	120	500	False
+simB 6 nolag	10	1000001	150	500	False
+simB 7 nolag	0	1	100	500	False
+simB 7 full	0	1	100	500	False
+simB 7 nolag	1	100001	100	500	False
+simB 7 full	1	100001	134	148	True
+simB 7 nolag	2	200001	112	500	False
+simB 7 nolag	3	300001	122	500	False
+simB 7 nolag	4	400001	114	500	False
+simB 8 full	0	1	100	500	False
+simB 7 nolag	5	500001	162	500	False
+simB 7 nolag	6	600001	120	500	False
+simB 8 full	1	100001	160	286	True
+simB 7 nolag	7	700001	114	500	False
+simB 8 nolag	0	1	464	500	False
+simB 8 nolag	1	100001	122	500	False
+simB 7 nolag	8	800001	140	500	False
+simB 8 nolag	2	200001	112	500	False
+simB 7 nolag	9	900001	120	500	False
+simB 8 nolag	3	300001	100	500	False
+simB 7 nolag	10	1000001	100	500	False
+simB 8 nolag	4	400001	168	500	False
+simB 8 nolag	5	500001	142	500	False
+simB 8 nolag	6	600001	120	500	False
+simB 9 full	0	1	100	500	False
+simB 8 nolag	7	700001	114	500	False
+simB 9 full	1	100001	126	146	True
+simB 8 nolag	8	800001	140	500	False
+simB 8 nolag	9	900001	120	500	False
+simB 9 nolag	0	1	100	500	False
+simB 8 nolag	10	1000001	100	500	False
+simB 9 nolag	1	100001	100	500	False
+simB 9 nolag	2	200001	112	500	False
+simB 9 nolag	3	300001	122	500	False
+simB 9 nolag	4	400001	118	500	False
+simB 10 full	0	1	100	500	False
+simB 9 nolag	5	500001	142	500	False
+simB 10 full	1	100001	126	154	True
+simB 9 nolag	6	600001	120	500	False
+simB 10 nolag	0	1	100	500	False
+simB 9 nolag	7	700001	114	500	False
+simB 10 nolag	1	100001	100	500	False
+simB 9 nolag	8	800001	100	500	False
+simB 10 nolag	2	200001	130	500	False
+simB 9 nolag	9	900001	120	500	False
+simB 10 nolag	3	300001	130	500	False
+simB 9 nolag	10	1000001	100	500	False
+simB 10 nolag	4	400001	112	500	False
+simB 10 nolag	5	500001	140	500	False
+simB 10 nolag	6	600001	112	500	False
+simB 10 nolag	7	700001	114	500	False
+simB 10 nolag	8	800001	100	500	False
+simB 10 nolag	9	900001	120	500	False
+simB 10 nolag	10	1000001	100	500	False
+surr c4 k0	0	4007	100	500	False
+surr c19 k0	0	19007	100	500	False
+surr c19 k0	1	119007	112	124	True
+surr c4 k0	1	104007	140	152	True
+surr c21 k1	0	21017	100	500	False
+surr c22 k2	0	22027	100	500	False
+surr c21 k1	1	121017	120	132	True
+surr c22 k2	1	122027	100	500	False
+surr c22 k2	2	222027	114	126	True
+surr c8 k3	0	8037	100	500	False
+surr c8 k3	1	108037	120	132	True
+surr c14 k3	0	14037	100	500	False
+surr c14 k3	1	114037	140	152	True
+surr c7 k4	0	7047	100	500	False
+surr c7 k4	1	107047	130	142	True
+surr c17 k4	0	17047	100	500	False
+surr c17 k4	1	117047	120	132	True
+sens c20 base	0	20001	100	500	False
+sens c14 base	0	14001	100	500	False
+sens c20 base	1	120001	120	132	True
+sens c14 base	1	114001	130	142	True
+sens c14 grid20	0	14001	100	500	False
+sens c14 grid20	1	114001	130	142	True
+sens c1 sqrt	0	1001	100	500	False
+sens c1 sqrt	1	101001	112	124	True
+sens c7 sqrt	0	7001	100	500	False
+sens c7 sqrt	1	107001	140	152	True
+sens c10 sqrt	0	10001	100	500	False
+sens c17 sqrt	0	17001	100	500	False
+sens c17 sqrt	1	117001	130	142	True
+sens c10 sqrt	1	110001	100	500	False
+sens c18 sqrt	0	18001	100	500	False
+sens c10 sqrt	2	210001	100	500	False
+sens c18 sqrt	1	118001	112	124	True
+sens c10 sqrt	3	310001	120	132	True
+sens c19 sqrt	0	19001	100	500	False
+sens c20 sqrt	0	20001	100	500	False
+sens c20 sqrt	1	120001	112	124	True
+sens c19 sqrt	1	119001	100	500	False
+sens c19 sqrt	2	219001	100	500	False
+sens c19 sqrt	3	319001	100	500	False
+sens c19 sqrt	4	419001	120	132	True
+relabel c14	0	14001	100	500	False
+relabel c20	0	20001	100	500	False
+relabel c14	1	114001	130	142	True
+relabel c20	1	120001	120	132	True
+diag c17 r3	0	17003	100	600	False
+diag c14 r1	0	14001	100	600	False
+diag c17 r3	1	117003	120	320	True
+diag c14 r1	1	114001	130	330	True
+diag c20 r1	0	20001	100	600	False
+diag c20 r1	1	120001	120	320	True

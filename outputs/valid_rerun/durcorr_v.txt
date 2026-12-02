@@ -1,0 +1,6 @@
+full ['mixed', 'close', 'overlap'] sets 30 r=0.54
+nolag ['mixed', 'close', 'overlap'] sets 21 r=0.48
+nolag ['mixed'] sets 10 r=0.39
+full ['mixed'] sets 10 r=0.46
+nmf ['mixed', 'close', 'overlap'] sets 30 r=0.50
+bp ['mixed', 'close', 'overlap'] sets 30 r=0.43

@@ -1,0 +1,10 @@
+L: first attempts invalid 3/69, reruns 3, still invalid after 10 reruns 0; first-attempt burn-in median 120; all 3 runs agree (kappa>=0.99) in 21/23 controls; burst rate 40.4 +- 13.5/min; peak freq mean 22.7 Hz
+U: first attempts invalid 5/69, reruns 6, still invalid after 10 reruns 0; first-attempt burn-in median 120; all 3 runs agree (kappa>=0.99) in 22/23 controls; burst rate 52.0 +- 16.3/min; peak freq mean 22.7 Hz
+N: first attempts invalid 15/69, reruns 20, still invalid after 10 reruns 0; first-attempt burn-in median 120; all 3 runs agree (kappa>=0.99) in 22/23 controls; burst rate 59.0 +- 17.2/min; peak freq mean 22.9 Hz
+median corr of beta activation: U vs N 0.999, U vs L 0.995, L vs N 0.994, L vs MATLAB full 1.000, U vs MATLAB full 0.995
+lag-1 autocorrelation of activation (smoothness): L 0.983, U 0.978, N 0.977
+same peak frequency as L: U 22/23, N 20/23
+--- paper criterion: beta temporal factors of all three runs correlate with rho >= 0.999 (Table IV)
+L: 20/23 controls with all pairs rho >= 0.999; median of the minimum pairwise rho 0.9997 (min 0.676)
+U: 20/23 controls with all pairs rho >= 0.999; median of the minimum pairwise rho 0.9998 (min 0.918)
+N: 0/23 controls with all pairs rho >= 0.999; median of the minimum pairwise rho 0.9967 (min 0.786)

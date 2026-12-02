@@ -1,0 +1,90 @@
+       cond      sel  precision  recall     f1  false_per_min  onset_abs  offset_abs  dur_err  split   merge  n_true  n_det
+0     mixed     rule      0.504   0.637  0.562         21.385     70.403      81.359  108.341  1.205   0.119     664    840
+1     mixed  matched      0.504   0.637  0.562         21.385     70.403      81.359  108.341  1.205   0.119     664    840
+2     close     rule      0.598   0.778  0.676         31.744     49.416      58.402  114.658  0.084  12.208    1184   1540
+3     close  matched      0.598   0.778  0.676         31.744     49.416      58.402  114.658  0.084  12.208    1184   1540
+4   overlap     rule      0.440   0.974  0.606         37.231     58.020      74.623  151.507  0.171   0.077     586   1297
+5   overlap  matched      0.440   0.974  0.606         37.231     58.020      74.623  151.507  0.171   0.077     586   1297
+6   null_ap     rule      0.000     NaN    NaN        109.538        NaN         NaN      NaN    NaN   0.000       0   1068
+7   null_ap  matched      0.000     NaN    NaN        107.590        NaN         NaN      NaN    NaN   0.000       0   1049
+8   null_nb     rule      0.000     NaN    NaN        113.744        NaN         NaN      NaN    NaN   0.000       0   1109
+9   null_nb  matched      0.000     NaN    NaN        121.026        NaN         NaN      NaN    NaN   0.000       0   1180
+10  null_tr     rule      0.000     NaN    NaN        100.718        NaN         NaN      NaN    NaN   0.000       0    982
+11  null_tr  matched      0.000     NaN    NaN        119.692        NaN         NaN      NaN    NaN   0.000       0   1167
+{
+"mixed": {
+"best_run": 3,
+"fe": [
+20.606020186838187,
+20.59895420139882,
+20.548469774645422
+],
+"rule_state": 0
+},
+"close": {
+"best_run": 1,
+"fe": [
+20.48449060911822,
+20.488014109534245,
+20.52037387284836
+],
+"rule_state": 2
+},
+"overlap": {
+"best_run": 3,
+"fe": [
+20.071803581368254,
+20.063668452747383,
+20.053691025681907
+],
+"rule_state": 1
+},
+"null_ap": {
+"best_run": 2,
+"fe": [
+22.27172292319025,
+22.252949784047455,
+22.259850140332826
+],
+"rule_state": 1
+},
+"null_nb": {
+"best_run": 3,
+"fe": [
+21.591201946510953,
+21.580708250517006,
+21.578138304907124
+],
+"rule_state": 2
+},
+"null_tr": {
+"best_run": 3,
+"fe": [
+22.646431372977393,
+22.653045463117564,
+22.62754836595191
+],
+"rule_state": 2
+}
+}
+mixed signed onset med -53 ms, offset med 61 ms; xcorr lag samples -2.0
+close signed onset med -44 ms, offset med 57 ms; xcorr lag samples 0.5
+overlap signed onset med -56 ms, offset med 74 ms; xcorr lag samples 1.0
+best run 1 FE [22.4674, 22.4706, 22.4691] burst state 0
+state peak (>=3 Hz): [9.5, 3.0, 3.0]  beta-band power: [0.0426 0.0254 0.0095]
+burst-state beta peak per control (13-30 Hz): median 15.5
+run agreement of burst-state probability (median over controls) per pair: [0.247 0.831 0.436]
+HMM burst rate /min 53.8 +- 15.4 (median 56.9) | full method 40.4 +- 13.4
+HMM mean lifetime ms 312.5 +- 67.4 (median 306.6)
+HMM fractional occupancy of burst state 29.2 +- 12.0 (median 26.7) %
+full-method onsets found by HMM (+-50 ms): median 0.22; HMM onsets found by full: median 0.17; F1 median 0.17 (range 0.09-0.37)
+corr(HMM burst-state probability, full-method beta activation): median 0.28 (range 0.17-0.42)
+across-control corr of rates HMM vs full: 0.17
+HMM strata amp [0.5  0.67 0.73] dur [0.58 0.6  0.7 ] freq [0.19 0.74 0.92]
+mixed burst state peak 9.5
+mixed best run 3 state peaks [9.5, 9.5, 10.0] burst state 0
+close best run 1 state peaks [9.5, 9.5, 9.0] burst state 2
+overlap best run 3 state peaks [10.0, 11.0, 9.5] burst state 1
+null_ap best run 2 state peaks [3.0, 3.0, 3.0] burst state 1
+null_nb best run 3 state peaks [20.0, 3.0, 20.0] burst state 2
+null_tr best run 3 state peaks [3.0, 3.0, 3.0] burst state 2

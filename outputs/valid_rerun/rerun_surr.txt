@@ -1,0 +1,19 @@
+surr c4 k0 attempt 0 seed 4007 b 100 e 500 ok False
+surr c19 k0 attempt 0 seed 19007 b 100 e 500 ok False
+surr c19 k0 attempt 1 seed 119007 b 112 e 124 ok True
+surr c4 k0 attempt 1 seed 104007 b 140 e 152 ok True
+surr c21 k1 attempt 0 seed 21017 b 100 e 500 ok False
+surr c22 k2 attempt 0 seed 22027 b 100 e 500 ok False
+surr c21 k1 attempt 1 seed 121017 b 120 e 132 ok True
+surr c22 k2 attempt 1 seed 122027 b 100 e 500 ok False
+surr c22 k2 attempt 2 seed 222027 b 114 e 126 ok True
+surr c8 k3 attempt 0 seed 8037 b 100 e 500 ok False
+surr c8 k3 attempt 1 seed 108037 b 120 e 132 ok True
+surr c14 k3 attempt 0 seed 14037 b 100 e 500 ok False
+surr c14 k3 attempt 1 seed 114037 b 140 e 152 ok True
+surr c7 k4 attempt 0 seed 7047 b 100 e 500 ok False
+surr c7 k4 attempt 1 seed 107047 b 130 e 142 ok True
+surr c17 k4 attempt 0 seed 17047 b 100 e 500 ok False
+surr c17 k4 attempt 1 seed 117047 b 120 e 132 ok True
+stage done surr
+exit 0

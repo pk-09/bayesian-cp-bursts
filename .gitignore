@@ -1,0 +1,17 @@
+# participant data and derived results: never commit
+results_tde15/
+*.mat
+*.bdf
+*.npz
+*.npy
+*.pkl
+subject_map.json
+**/out/
+diag_parts*/
+sens_parts/
+# python / OS
+__pycache__/
+*.pyc
+.DS_Store
+python/*_check.png
+python/*.csv

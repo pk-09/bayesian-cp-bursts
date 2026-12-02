@@ -1,0 +1,4 @@
+controls with >=2 beta comps: 20 /23
+recalibrated multiplier 5.9 (mean r 0.733); rate 47.6+-20.4/min; at 4.1x: 81.4+-27.1/min
+4.1x: real 81.4+-27.1, surrogates 83.0+-22.5/min; real>surr in 13/23; Wilcoxon p=0.903
+5.9x: real 47.6+-20.4, surrogates 35.0+-12.2/min; real>surr in 20/23; Wilcoxon p=8.85e-05

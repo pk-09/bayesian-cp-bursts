@@ -1,0 +1,24 @@
+c01 peak 24 Hz  FWHM 10.0  lower half-max 20.0  upper 30.0  value@5Hz 0.17 @40Hz 0.14
+c02 peak 26 Hz  FWHM 11.0  lower half-max 21.0  upper 32.0  value@5Hz 0.06 @40Hz 0.12
+c03 peak 21 Hz  FWHM 9.0  lower half-max 17.0  upper 26.0  value@5Hz 0.07 @40Hz 0.05
+c04 peak 22 Hz  FWHM 10.0  lower half-max 18.0  upper 28.0  value@5Hz 0.21 @40Hz 0.18
+c05 peak 27 Hz  FWHM 15.0  lower half-max 22.0  upper 37.0  value@5Hz 0.11 @40Hz 0.38
+c06 peak 23 Hz  FWHM 9.0  lower half-max 19.0  upper 28.0  value@5Hz 0.09 @40Hz 0.13
+c07 peak 19 Hz  FWHM 8.0  lower half-max 16.0  upper 24.0  value@5Hz 0.10 @40Hz 0.06
+c08 peak 24 Hz  FWHM 13.0  lower half-max 19.0  upper 32.0  value@5Hz 0.10 @40Hz 0.16
+c09 peak 20 Hz  FWHM 10.0  lower half-max 16.0  upper 26.0  value@5Hz 0.13 @40Hz 0.09
+c10 peak 23 Hz  FWHM 9.0  lower half-max 19.0  upper 28.0  value@5Hz 0.10 @40Hz 0.09
+c11 peak 27 Hz  FWHM 11.0  lower half-max 23.0  upper 34.0  value@5Hz 0.20 @40Hz 0.29
+c12 peak 22 Hz  FWHM 9.0  lower half-max 18.0  upper 27.0  value@5Hz 0.07 @40Hz 0.08
+c13 peak 22 Hz  FWHM 8.0  lower half-max 18.0  upper 26.0  value@5Hz 0.07 @40Hz 0.04
+c14 peak 27 Hz  FWHM 11.0  lower half-max 23.0  upper 34.0  value@5Hz 0.28 @40Hz 0.24
+c15 peak 27 Hz  FWHM 10.0  lower half-max 22.0  upper 32.0  value@5Hz 0.17 @40Hz 0.12
+c16 peak 23 Hz  FWHM 9.0  lower half-max 19.0  upper 28.0  value@5Hz 0.06 @40Hz 0.15
+c17 peak 17 Hz  FWHM 11.0  lower half-max 13.0  upper 24.0  value@5Hz 0.22 @40Hz 0.13
+c18 peak 25 Hz  FWHM 9.0  lower half-max 21.0  upper 30.0  value@5Hz 0.06 @40Hz 0.08
+c19 peak 17 Hz  FWHM 16.0  lower half-max 13.0  upper 29.0  value@5Hz 0.37 @40Hz 0.36
+c20 peak 23 Hz  FWHM 9.0  lower half-max 19.0  upper 28.0  value@5Hz 0.07 @40Hz 0.05
+c21 peak 22 Hz  FWHM 9.0  lower half-max 18.0  upper 27.0  value@5Hz 0.09 @40Hz 0.02
+c22 peak 17 Hz  FWHM 10.0  lower half-max 13.0  upper 23.0  value@5Hz 0.16 @40Hz 0.08
+c23 peak 24 Hz  FWHM 10.0  lower half-max 19.0  upper 29.0  value@5Hz 0.09 @40Hz 0.13
+exit 0

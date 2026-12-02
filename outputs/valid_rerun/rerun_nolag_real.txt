@@ -1,0 +1,37 @@
+nolag_real c2 r3 attempt 0 seed 2003 b 100 e 500 ok False
+nolag_real c5 r1 attempt 0 seed 5001 b 100 e 500 ok False
+nolag_real c2 r3 attempt 1 seed 102003 b 120 e 132 ok True
+nolag_real c5 r1 attempt 1 seed 105001 b 410 e 422 ok True
+nolag_real c6 r2 attempt 0 seed 6002 b 100 e 500 ok False
+nolag_real c6 r2 attempt 1 seed 106002 b 140 e 152 ok True
+nolag_real c7 r1 attempt 0 seed 7001 b 100 e 500 ok False
+nolag_real c7 r1 attempt 1 seed 107001 b 120 e 132 ok True
+nolag_real c11 r2 attempt 0 seed 11002 b 100 e 500 ok False
+nolag_real c12 r2 attempt 0 seed 12002 b 100 e 500 ok False
+nolag_real c12 r2 attempt 1 seed 112002 b 120 e 132 ok True
+nolag_real c11 r2 attempt 1 seed 111002 b 100 e 500 ok False
+nolag_real c11 r2 attempt 2 seed 211002 b 120 e 132 ok True
+nolag_real c14 r3 attempt 0 seed 14003 b 100 e 500 ok False
+nolag_real c14 r3 attempt 1 seed 114003 b 112 e 124 ok True
+nolag_real c17 r1 attempt 0 seed 17001 b 100 e 500 ok False
+nolag_real c17 r1 attempt 1 seed 117001 b 120 e 132 ok True
+nolag_real c17 r2 attempt 0 seed 17002 b 100 e 500 ok False
+nolag_real c17 r2 attempt 1 seed 117002 b 120 e 132 ok True
+nolag_real c17 r3 attempt 0 seed 17003 b 100 e 500 ok False
+nolag_real c17 r3 attempt 1 seed 117003 b 122 e 134 ok True
+nolag_real c18 r3 attempt 0 seed 18003 b 100 e 500 ok False
+nolag_real c18 r3 attempt 1 seed 118003 b 140 e 152 ok True
+nolag_real c20 r3 attempt 0 seed 20003 b 100 e 500 ok False
+nolag_real c20 r3 attempt 1 seed 120003 b 114 e 126 ok True
+nolag_real c21 r2 attempt 0 seed 21002 b 100 e 500 ok False
+nolag_real c21 r2 attempt 1 seed 121002 b 114 e 126 ok True
+nolag_real c21 r3 attempt 0 seed 21003 b 100 e 500 ok False
+nolag_real c22 r1 attempt 0 seed 22001 b 100 e 500 ok False
+nolag_real c21 r3 attempt 1 seed 121003 b 100 e 500 ok False
+nolag_real c21 r3 attempt 2 seed 221003 b 154 e 166 ok True
+nolag_real c22 r1 attempt 1 seed 122001 b 100 e 500 ok False
+nolag_real c22 r1 attempt 2 seed 222001 b 100 e 500 ok False
+nolag_real c22 r1 attempt 3 seed 322001 b 100 e 500 ok False
+nolag_real c22 r1 attempt 4 seed 422001 b 120 e 132 ok True
+stage done nolag_real
+exit 0

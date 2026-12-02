@@ -1,0 +1,5 @@
+beta comps per control [ 0  3 12  8]
+bursts per control mean 92.91 sd 39.79 median 96.00 q1 84.50 q3 117.50 min 3.00 max 163.00
+rate /min mean 47.65 sd 20.41 median 49.23 q1 43.33 q3 60.26 min 1.54 max 83.59
+median duration ms mean 154.99 sd 17.12 median 151.81 q1 144.32 q3 163.10 min 118.31 max 189.75
+pooled median duration 155.4 n 2137

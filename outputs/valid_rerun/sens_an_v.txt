@@ -1,0 +1,6 @@
+base    r with base median 1.0000 (min 1.000); same peak 23/23; bursts 78.6±26.4; median dur 128.2 ms; posterior rel. SD of beta factor 7.42%
+grid20  r with base median 0.9993 (min 0.999); same peak 23/23; bursts 78.0±26.2; median dur 130.4 ms; posterior rel. SD of beta factor 7.35%
+lag7    r with base median 0.9531 (min 0.902); same peak 22/23; bursts 95.7±31.0; median dur 114.5 ms; posterior rel. SD of beta factor 10.14%
+sqrt    r with base median 0.8160 (min 0.196); same peak 4/23; bursts 125.3±26.4; median dur 98.0 ms; posterior rel. SD of beta factor 7.82%
+grid20: rel SD ratio to base 0.99; sqrt(entry ratio) 1.41
+lag7: rel SD ratio to base 1.37; sqrt(entry ratio) 1.46
