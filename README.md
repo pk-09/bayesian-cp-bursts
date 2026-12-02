@@ -39,6 +39,8 @@ The scripts expect the MATLAB pipeline output (`control_XX_tde15_results.mat`, o
 * MATLAB R2018b or newer, [FieldTrip](https://www.fieldtriptoolbox.org/), [Tensor Toolbox](https://www.tensortoolbox.org/) v3.6 or newer.
   `rtnorm.m` (truncated Gaussian sampler by V. Mazet, GPL-2) must be downloaded separately, see
   [THIRD_PARTY.md](THIRD_PARTY.md). The Statistics Toolbox is optional (`matlab/stats_fallback/`).
+  The files in `matlab/` were checked in R2024b with FieldTrip 20241025 and Tensor Toolbox v3.6; the
+  checks are listed at the end of `matlab/README_pipeline.txt`.
 * Python 3.10 or newer (3.13 was used) with the packages in `requirements.txt`. The HMM comparison additionally needs
   [osl-dynamics](https://github.com/OHBA-analysis/osl-dynamics) (2.3.0 was used, with TensorFlow 2.19).
 
@@ -83,6 +85,7 @@ versions reported in the paper.
 | All-beta alternative selection rule | – | `allbeta.py`, `allbeta_real.py`, `allbeta_table.py` (Table III, lower block), `dynamic_range.py` (control 19) |
 | Spectral peak checks, band-pass envelope detector, bootstrap of the threshold | – | `peakchk.py`, `vind.py`, `boot.py` |
 | Run consistency of the full and no-lag models (Table IV) | `real2.py` | `runs_check.py` |
+| Frequency grid of the Python port against FieldTrip's (see the note below) | `freq_grid.py` (one chain per control on each tensor) | `freq_grid.py` |
 
 Superseded first versions, kept because other scripts load parts of them: `bench_an.py`,
 `bench_all.py`, `allbeta_surr.py`, `diag_an.py`, `nullrate.py`, `realcmp.py`, `sens_an.py`,
@@ -111,6 +114,17 @@ Seeds are fixed throughout (control c, run r: 1000·c + r; MATLAB reruns 2000·c
 The Python analyses were re-run from a clean clone with the package versions in `requirements.txt`: the tables, the figures and
 the text outputs in `outputs/` were reproduced exactly, and the chains tested were bit-identical to the original runs. Other
 NumPy/SciPy or BLAS versions may give small numerical differences in the chains.
+
+**Frequencies of the MATLAB and Python tensors.** FieldTrip evaluates the power at the requested
+frequencies rounded to the nearest multiple of fs/N, which for the series of the paper (N = 51186 samples)
+gives 5.0014 … 40.0009 Hz, at most 0.0025 Hz from 5, 6, …, 40 Hz; these values are stored as `foi` in the
+result files. The Python port (`lib.mtmconvol_pow`) uses the nominal 5, 6, …, 40 Hz. At FieldTrip's
+frequencies (`lib.fieldtrip_foi`) it reproduces the FieldTrip tensor to rounding error. At the nominal
+frequencies the two tensors differ by 0.05% (median relative RMS difference over the 23 controls; at most
+0.09%), which does not change the results: with the same seed, the chains on the two tensors had the same
+burn-in and stopping iterations in all 23 controls, and over the 21 valid ones the beta activations
+correlated at 0.999999 or more, the peak frequency was the same, and the burst counts differed by at most
+one (`python/freq_grid.py`, `outputs/analyses/freq_grid.txt`).
 
 ## Licence
 

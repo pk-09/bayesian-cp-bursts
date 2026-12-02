@@ -22,6 +22,7 @@ subset of their chains, which were bit-identical to the original runs.
 | `mlcmp.txt` | `mlcmp.py` (after `mlcp.py`) | Maximum-likelihood nonnegative CP against the posterior means |
 | `burnin_test.txt` | `burnin_test.py` | Burn-in behaviour of the runs that had to be rerun |
 | `vind.txt` | `vind.py` | Band-pass envelope detector on the real data |
+| `freq_grid.txt` | `freq_grid.py` | Python tensor at the nominal frequencies against FieldTrip's frequency grid (not in the paper; see the main README) |
 
 First versions of the analyses of the Python chains, before the valid-run rule was applied to every chain,
 kept for reference only (the paper uses the `_v` versions in `valid_rerun/`): `bench_an.txt`,

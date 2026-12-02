@@ -2,6 +2,7 @@
 
 tde_embed      = osl-dynamics time_embed (same as tde_embed.m)
 mtmconvol_pow  = FieldTrip ft_freqanalysis/mtmconvol, Hanning taper, power
+                 (at the nominal frequencies 5, 6, ..., 40 Hz; see fieldtrip_foi)
 gibbs_nncp     = BayesianNNCP_Gibbs.m (Yang): exponential priors, Gamma noise,
                  truncated-normal column updates, Geweke burn-in, FWSR stop
 align_average  = create_component_history + align_component_history +
@@ -25,11 +26,26 @@ def tde_embed(x, n_emb):
 
 
 # ------------------------------------------------------------------ FieldTrip mtmconvol
+def fieldtrip_foi(n_samples, fs=FS, foi=FOI):
+    """Frequencies at which FieldTrip's mtmconvol evaluates the power: the requested foi rounded to the
+    nearest multiple of fs / n_samples (n_samples = length of the data, 51186 for the embedded series of
+    the paper, giving 5.0014 ... 40.0009 Hz, at most 0.0025 Hz from the requested values). These are the
+    values stored as foi by the MATLAB pipeline."""
+    return np.round(np.asarray(foi, float) * n_samples / fs) * fs / n_samples
+
+
 def mtmconvol_pow(data, fs=FS, foi=FOI, toi=TOI, cycles=5.0):
     """data: channels x samples, time axis starts at 0.
     Power at (channel, foi, toi):  (2/N_f) |sum_m x(n_t + m) w_f(m)|^2,
     w_f(m) = h_f(m) exp(i 2 pi f m / fs) with h_f a unit-norm Hanning taper
-    of N_f = round(cycles/f * fs) samples centred on n_t = round(toi * fs)."""
+    of N_f = round(cycles/f * fs) samples centred on n_t = round(toi * fs).
+
+    Frequencies: the default foi are the nominal 5, 6, ..., 40 Hz, and all Python analyses of the paper
+    use them. FieldTrip (the MATLAB pipeline) uses fieldtrip_foi(data.shape[1]) instead; with
+    foi=fieldtrip_foi(data.shape[1]) this function reproduces the FieldTrip tensor to rounding error
+    (relative difference at most 4e-14 in the sum, the maximum and 60 test entries of each of the 23
+    tensors of the paper). The nominal and the FieldTrip tensors differ by about 0.05% (relative RMS),
+    with no effect on the results: see freq_grid.py and ../outputs/analyses/freq_grid.txt."""
     data = np.atleast_2d(np.asarray(data, float))
     data = data - data.mean(axis=1, keepdims=True)          # FieldTrip polyremoval 0
     idx = np.round(toi * fs).astype(int)

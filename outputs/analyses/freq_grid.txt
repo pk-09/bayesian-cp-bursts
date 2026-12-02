@@ -1,0 +1,32 @@
+frequencies: nominal 5, 6, ..., 40 Hz against FieldTrip grid; largest offset 0.0025 Hz
+tensors, 23 controls: relative RMS difference median 4.82e-04, range 3.48e-04 to 9.26e-04
+
+Gibbs chain with seed 1000 c + 1 on the nominal / grid tensor
+control  1: burn-in, stop 160, 172 / 160, 172 | activation corr 1.000000 | peak 24 / 24 Hz | bursts 113 / 112 | median duration 105.8 / 105.9 ms | valid True / True
+control  2: burn-in, stop 120, 132 / 120, 132 | activation corr 1.000000 | peak 26 / 26 Hz | bursts  71 /  71 | median duration 121.9 / 121.9 ms | valid True / True
+control  3: burn-in, stop 120, 132 / 120, 132 | activation corr 1.000000 | peak 21 / 21 Hz | bursts 115 / 115 | median duration 126.2 / 126.2 ms | valid True / True
+control  4: burn-in, stop 194, 206 / 194, 206 | activation corr 1.000000 | peak 22 / 22 Hz | bursts  59 /  59 | median duration 128.3 / 128.3 ms | valid True / True
+control  5: burn-in, stop 140, 152 / 140, 152 | activation corr 1.000000 | peak 27 / 27 Hz | bursts 100 / 100 | median duration 105.0 / 105.0 ms | valid True / True
+control  6: burn-in, stop 124, 136 / 124, 136 | activation corr 1.000000 | peak 23 / 23 Hz | bursts  71 /  71 | median duration 132.6 / 132.6 ms | valid True / True
+control  7: burn-in, stop 120, 132 / 120, 132 | activation corr 0.999999 | peak 19 / 19 Hz | bursts  90 /  90 | median duration 131.9 / 131.9 ms | valid True / True
+control  8: burn-in, stop 120, 132 / 120, 132 | activation corr 1.000000 | peak 24 / 24 Hz | bursts  69 /  69 | median duration 115.6 / 115.4 ms | valid True / True
+control  9: burn-in, stop 120, 132 / 120, 132 | activation corr 1.000000 | peak 20 / 20 Hz | bursts  75 /  76 | median duration 121.8 / 122.2 ms | valid True / True
+control 10: burn-in, stop 114, 126 / 114, 126 | activation corr 1.000000 | peak 23 / 23 Hz | bursts  69 /  69 | median duration 145.0 / 145.0 ms | valid True / True
+control 11: burn-in, stop 120, 132 / 120, 132 | activation corr 0.999999 | peak 27 / 27 Hz | bursts  60 /  60 | median duration 151.4 / 151.4 ms | valid True / True
+control 12: burn-in, stop 120, 132 / 120, 132 | activation corr 1.000000 | peak 22 / 22 Hz | bursts 105 / 105 | median duration 133.1 / 133.1 ms | valid True / True
+control 13: burn-in, stop 114, 126 / 114, 126 | activation corr 1.000000 | peak 22 / 22 Hz | bursts 116 / 116 | median duration 122.8 / 122.8 ms | valid True / True
+control 14: burn-in, stop 100, 500 / 100, 500 | activation corr 0.999994 | peak 27 / 27 Hz | bursts  50 /  50 | median duration 113.6 / 113.6 ms | valid False / False
+control 15: burn-in, stop 112, 124 / 112, 124 | activation corr 1.000000 | peak 27 / 27 Hz | bursts  85 /  85 | median duration 116.2 / 116.2 ms | valid True / True
+control 16: burn-in, stop 120, 132 / 120, 132 | activation corr 1.000000 | peak 23 / 23 Hz | bursts  69 /  69 | median duration 117.0 / 116.9 ms | valid True / True
+control 17: burn-in, stop 120, 132 / 120, 132 | activation corr 1.000000 | peak 17 / 17 Hz | bursts  47 /  47 | median duration 171.4 / 171.4 ms | valid True / True
+control 18: burn-in, stop 140, 152 / 140, 152 | activation corr 1.000000 | peak 25 / 25 Hz | bursts  90 /  90 | median duration 116.6 / 116.6 ms | valid True / True
+control 19: burn-in, stop 112, 124 / 112, 124 | activation corr 1.000000 | peak 17 / 17 Hz | bursts  15 /  15 | median duration 148.1 / 148.1 ms | valid True / True
+control 20: burn-in, stop 100, 500 / 100, 500 | activation corr 1.000000 | peak 23 / 23 Hz | bursts 100 / 100 | median duration 139.8 / 139.8 ms | valid False / False
+control 21: burn-in, stop 120, 132 / 120, 132 | activation corr 1.000000 | peak 22 / 22 Hz | bursts 104 / 104 | median duration 111.8 / 111.8 ms | valid True / True
+control 22: burn-in, stop 150, 162 / 150, 162 | activation corr 1.000000 | peak 17 / 17 Hz | bursts  42 /  42 | median duration 155.8 / 155.8 ms | valid True / True
+control 23: burn-in, stop 112, 124 / 112, 124 | activation corr 1.000000 | peak 24 / 24 Hz | bursts  96 /  95 | median duration 120.4 / 119.4 ms | valid True / True
+
+same burn-in and stopping iteration on both tensors: 23 of 23 controls
+valid first attempt on both tensors: 21 of 23 (not valid: controls 14, 20)
+over the valid ones: activation corr median 1.000000, min 0.999999; same peak frequency in 21 of 21; burst count difference: median 0.0, max 1; difference of the median duration: median 0.02 ms, max 0.91 ms
+group mean over the valid ones: bursts 79.10 (nominal), 79.05 (grid); median duration 128.51 ms (nominal), 128.48 ms (grid)
